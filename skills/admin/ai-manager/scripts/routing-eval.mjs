@@ -23,7 +23,7 @@ import { basename, join } from "node:path";
 const VIBE_KIT = process.env.VIBE_KIT_ROOT ?? join(homedir(), "Studio/vibe-kit");
 const EVALS = join(VIBE_KIT, "ai-doc/skills/admin/kit/ai-manager/evals");
 const SKILLS_SRC = join(VIBE_KIT, "ai-doc/skills");
-const AGENTS_SRC = join(VIBE_KIT, ".claude/agents");
+const AGENTS_SRC = join(VIBE_KIT, "ai-doc/agents");
 const AGENTS_CORE = join(VIBE_KIT, "ai-doc/references/agents-core.md");
 const CASES = join(EVALS, "routing.json");
 const RESULTS = join(EVALS, "routing-results.json");
