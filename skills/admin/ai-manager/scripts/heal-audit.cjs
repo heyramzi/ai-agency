@@ -60,7 +60,9 @@ function audit(skill, now) {
   const stale = skill.entries.filter((e) => e.date && daysBetween(e.date, now) > FOLD_AFTER_DAYS);
   if (stale.length > 0) {
     // Name the file and dates: without them a fixer guessed `failure-log.md` and globbed for it (TSK-3875).
-    const where = skill.entriesFile ? ` in ${skill.entriesFile}` : " in its SKILL.md Learned Patterns";
+    const where = skill.entriesFile
+      ? ` in ${skill.entriesFile}`
+      : " in its SKILL.md Learned Patterns";
     const dates = [...new Set(stale.map((e) => e.date))].join(", ");
     errors.push(
       `${stale.length} entries older than ${FOLD_AFTER_DAYS} days${where} (${dates}): fold each into the body or delete it`,
