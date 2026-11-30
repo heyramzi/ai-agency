@@ -14,6 +14,19 @@ for word and the middle his own way, so a fully scripted middle comes out read a
 each written line out loud before filing it. If you run out of breath or it sounds like a slide,
 rewrite it.
 
+## What makes a Short work
+
+Read this before the first line. It's what the numbers say, and it outranks every checker below.
+
+- **The wording of the first line barely matters. The idea in it does.** On 8,205 transcribed Shorts in CutKit's corpus, first-line length, a question, a number or "you" each move the winner rate by a factor of 0.93 to 1.13 (base 35%). Thibault Diringer's French landlord Shorts at 30k to 150k views open on 25-word sentences. A short, well-shaped hook on a dull idea still flops.
+- **Open on a loss on the viewer's own money, with its size.** "Plus de 95 % des taxes foncières sont erronées", "jusqu'à 43 % d'impôts sur vos loyers", "pas un, pas deux, mais trois impôts". Deadline-and-hassle openers ("ton avis se paie avant le 15, tu le trouves pas") carry no loss. Good news ("pas perdu") carries none until a wrong belief puts money at risk.
+- **Show a common mistake being made, and someone stopping it.** Within one creator, the tax winners are a person about to lose money on a belief the viewer holds: the raise that "pushes you into a higher bracket", the refund that's "a good thing", the whole loan payment put down as a charge. The flops from the same creators explain a topic ("this video is about how taxes work", "a 401k is a retirement account...").
+- **One idea, one worked example in round numbers, computed out loud.** "1 000 € à 1,2, ça fait 1 200." Never cents (6 655,60 €), never 3 points plus exceptions.
+- **No definitions.** "Exonéré, ça veut dire...", "La liasse, c'est le formulaire..." stop the Short dead. If a word needs a gloss, the consequence carries it ("tu deviens propriétaire, donc ça se déduit pas").
+- **An enemy helps.** The tax office's mistake, a bug, a paid offer for something free. The creator is on the viewer's side.
+- **News and reform travel furthest** (Dougs on reform, 21k to 31k on a small sample). E-invoicing Shorts stay under 9k even at Dougs, so that topic gets the money angle (don't pay for it) or doesn't get made.
+
+
 ## The order of work
 
 1. **Mine the raw transcript for an action, never the wiki note for an insight.** The nugget is
@@ -52,11 +65,11 @@ rewrite it.
    `humanizer` read by eye. Fix a rate by rewriting the sentence, never by gluing 2 together with
    "and". 2 hits stay when you'd defend them out loud, because the top band runs on both: a
    "here's how" opener and a 2-beat slogan ("one library, one rule"). Count steps the way the
-   top band does, "step 1, step 2, step 3" out loud. Then CutKit's `check_script`: nothing is
-   filed under a B (B- fails), so keep rewriting until every script in the batch has B or A. The grade is the floor, not the test. It doesn't track
-   breakout (rank correlation -0.06 on 20 competitor Shorts) and gave S12 a B- when the author called it unreadable, so
-   the truth rule still outranks it and the last test is yours: read it out loud to someone
-   who's never heard of the subject. A batch fanned out to subagents goes to `video-producer`, never general-purpose.
+   top band does, "step 1, step 2, step 3" out loud. CutKit's `check_script` is a lint, not a gate: read its
+   failing items once and fix the real ones, never rewrite in a loop to raise the score. Its letter
+   ranks the score against competitor scripts, so a weak pool turns a weak hook into a B+ (the old
+   "Short CFE 6" draft got 72 = B+ with a 21-word setup opener, TSK-3958). It doesn't track breakout (rank correlation -0.06 on 20 competitor Shorts) and gave S12 a B- when the author called it unreadable. The test is "What makes a Short work"
+   above, then reading it out loud to someone who's never heard of the subject. A batch fanned out to subagents goes to `video-producer`, never general-purpose.
 6. **Take the code** off `social`'s `scripts/ledger.json` plus the closed Socials tasks,
    never off memory. Then file it in CutKit, never Apple Notes. The script library is CutKit,
    so it's on his phone's teleprompter:
@@ -90,6 +103,7 @@ After the take, the coding, the edit and the scheduling are `social`'s `referenc
 
 ## Checklist
 
+- [ ] The opening states a loss or a mistake on the viewer's own money, with its size, and the body is one idea with one round-number example and no definitions
 - [ ] The opening names a shape from the hook library, and 3 rated variants sit in the brief
 - [ ] The 3 surfaces (frame, burned text and spoken line) make one claim
 - [ ] The clean read works out loud, the middle is bullets, and the ends are written word for word
