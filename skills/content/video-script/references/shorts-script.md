@@ -18,6 +18,13 @@ rewrite it.
 
 Read this before the first line. It's what the numbers say, and it outranks every checker below.
 
+**The hook makes the viewer feel something, always.** Fear or anger, sadness, or happiness, or a mix of them. Name the emotion before writing, then pick the template from [hook-library.md](hook-library.md) that carries it. A hook that states a fact or a date with no feeling fails however well it's shaped (The author, 30 Nov 2026, after 6 Locameublé Shorts that "create zero emotion"). What he rewrote LMS01's hook to: « Si tu loues un meublé, tu risques de passer à côté d'un impôt qui peut te coûter très cher. »
+
+- **Say the risk flat.** "Tu risques de", never "peut-être" or "les impôts t'ont peut-être laissé...". A hypothesis is the writer covering himself, and it kills the fear.
+- **Build on a real case, quoted.** A forum post, a Reddit thread, a taxpayer's complaint and the tax office's answer (plus.transformation.gouv.fr publishes both). Its own words carry the anger. Never invent one: with no real case, the Short runs on the viewer's own numbers.
+- **Business words, not the tax office's.** "Un investisseur", "une facture", "un courrier", "5 % en plus". Never "un contribuable", "un avis", "une relance", "une majoration": "On n'est pas inspecteur des impôts, on n'est pas politique."
+- **No costume.** "T'as", "Eh bien non", slang and "tu" thrown in to sound young read as an adult imitating teenagers. Say it the way you'd tell a friend who also invests. When the tone is doing the work, the idea is empty: find a better idea, not a punchier sentence.
+
 - **The wording of the first line barely matters. The idea in it does.** On 8,205 transcribed Shorts in CutKit's corpus, first-line length, a question, a number or "you" each move the winner rate by a factor of 0.93 to 1.13 (base 35%). Thibault Diringer's French landlord Shorts at 30k to 150k views open on 25-word sentences. A short, well-shaped hook on a dull idea still flops.
 - **Open on a loss on the viewer's own money, with its size.** "Plus de 95 % des taxes foncières sont erronées", "jusqu'à 43 % d'impôts sur vos loyers", "pas un, pas deux, mais trois impôts". Deadline-and-hassle openers ("ton avis se paie avant le 15, tu le trouves pas") carry no loss. Good news ("pas perdu") carries none until a wrong belief puts money at risk.
 - **Show a common mistake being made, and someone stopping it.** Within one creator, the tax winners are a person about to lose money on a belief the viewer holds: the raise that "pushes you into a higher bracket", the refund that's "a good thing", the whole loan payment put down as a charge. The flops from the same creators explain a topic ("this video is about how taxes work", "a 401k is a retirement account...").
