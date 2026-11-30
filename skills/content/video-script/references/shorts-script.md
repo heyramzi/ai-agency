@@ -71,8 +71,9 @@ Read this before the first line. It's what the numbers say, and it outranks ever
 5. **Run the gate.** `npx -y -p @heyramzi/lint heyramzi-slop <file> --register=shorts` on the clean read, then the
    `humanizer` read by eye. Fix a rate by rewriting the sentence, never by gluing 2 together with
    "and". 2 hits stay when you'd defend them out loud, because the top band runs on both: a
-   "here's how" opener and a 2-beat slogan ("one library, one rule"). Count steps the way the
-   top band does, "step 1, step 2, step 3" out loud. CutKit's `check_script` is a lint, not a gate: read its
+   "here's how" opener and a 2-beat slogan ("one library, one rule"). A hedged or comforting hook,
+   the tax office's words and stacked slang fail it. The hook shape, its length, counted steps and
+   the reply ask only print under `review`: they flagged the author's own best hook. CutKit's `check_script` is a lint, not a gate: read its
    failing items once and fix the real ones, never rewrite in a loop to raise the score. Its letter
    ranks the score against competitor scripts, so a weak pool turns a weak hook into a B+ (the old
    "Short CFE 6" draft got 72 = B+ with a 21-word setup opener, TSK-3958). It doesn't track breakout (rank correlation -0.06 on 20 competitor Shorts) and gave S12 a B- when the author called it unreadable. The test is "What makes a Short work"
