@@ -53,6 +53,14 @@ Every video runs Problem, Agitate, Solution, and the board opens the same way. O
 The board itself is the free download ("get the flowchart"). That replaces a lead-magnet plug in
 the first 2 minutes, which is where Delivery Ceiling lost people.
 
+## The worked case on the board
+
+A teaching board follows one worked case (`video-script`, `writing-the-script.md`, "The worked case"), and the board shows it before any result. The author sent the Locameublé 02 board back on 30 Nov 2026: its first frame said "3 months of rent lost" and "-2,187 €" over a blank page, with the flat, the loan and the rate never drawn.
+
+- **The case card is the first thing drawn after the hook line**: the object (the flat, the loan slip) with every input the video uses, price, loan, rate, length, monthly payment, rent. It stays in view, or comes back pinned in a corner, for the whole video.
+- **Each number on the board is built from the card in front of the viewer**, one line per step, with an arrow back to the card line it came from. A total with no visible inputs is the failure this rule exists for.
+- **The board fills as the voice goes.** Every spoken number, notion or analogy has its element, revealed on its beat. A frame with a large empty area while the voice talks is a frame missing its drawing, and the eval fails it.
+
 ## The visual bar
 
 - Pictures carry the concrete. A real object, a screenshot, a cover, a face reacting: at
@@ -94,3 +102,5 @@ out; don't fill it.
 9. No frame pitches. Testimonial walls, "who this is for" slides and prices stay off the board.
 10. A colour on the board stands for one thing, and you can say what.
 11. `humanizer` exits 0 on every label.
+12. The case card is drawn before the first result, and every number on the board traces to a line of it.
+13. Read the script beat by beat beside the frames: no spoken number, notion or analogy without an element revealed on that beat, and no frame left mostly empty while the voice runs.

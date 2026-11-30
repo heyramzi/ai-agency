@@ -46,6 +46,18 @@ Every body runs PAS, and the block names say which part they are: `Pain: ...`, `
 
 The Pain is paid for out of Attention: what they tried and what it costs. Without it the other 2 do its job badly: a broken morning is evidence, and evidence means something only to someone who already agreed it matters. **Every build ends on a visible state change**; a block ending on a sentence is a paragraph, one ending on the board looking different is a beat.
 
+## The worked case, and the thread that holds it
+
+A teaching video runs on one worked case, and the viewer has to know they're inside it. Without it every number lands with no context, and the script reads as a list of facts. The author sent the Locameublé 02 back for exactly that: the board said "3 months of rent lost, -2,187 €" with no flat, no loan, no rate, no monthly payment behind it (30 Nov 2026: "on la bombarde d'infos qui ne veulent rien dire").
+
+- **Say out loud that it's an example, and set it up in full before the first result.** "Let's take one case and follow it to the end" comes in the Pain, in 3 to 5 beats: who, what they bought, for how much, how they paid for it (loan amount, rate, length, monthly payment), what comes in each month, and the one fact that makes it hurt (the payment is bigger than the rent). The viewer steps into the case ("say it's yours"). A number from the case never appears before the case does.
+- **The case card goes on the board first and stays.** One card, top left, drawn as the case's object (a flat with its key, a loan slip), holding every input the video uses. Each later number on the board traces back to a line on that card, and the voice points at the card when it uses one.
+- **Each result is built in front of them, never dropped.** A headline number in the hook ("2,187 €") is fine as a teaser, but the block that explains it rebuilds it from the card on the board, one line per step, before moving on.
+- **Every block opens by picking up the last one.** Its first beat says where we are in the case and why this step comes next ("so 6,000 € are still in the funnel, and now your loan comes in"), never a new subject from nowhere. Read the first beats in order: they have to tell the whole story alone. If one could be swapped with another, the thread is broken.
+- **No explaining in Attention.** The rule behind the pain (the 50% flat rate, the 2 taxes) belongs to the Solution block that builds it. Attention only says what they tried, what it costs and what the video promises.
+- **No reintroducing.** The case is set up once. A second "take this flat, say it's yours" in Solution means the Pain didn't set it up.
+- **Nothing aloud without its drawing.** Each spoken number, each notion and each analogy has an element on the board revealed on that beat. The cold read (step 5) checks this too: give it the board labels with the script, and it flags any beat that talks over nothing.
+
 ## The why, and the viewer as hero
 
 - The lever is fear, already true. Name what's broken today, load the consequence, stop and let them answer (lever table: `video-hooks.md`). An invented stake is the one thing that can cost the account.
