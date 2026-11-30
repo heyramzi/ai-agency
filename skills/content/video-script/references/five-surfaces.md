@@ -11,7 +11,7 @@ A long-form video isn't finished when the script is. It's finished when someone 
 | The calendar | The calendar row | by hand |
 
 - The script's home is the concept (`metadata.script`). A script in a repo file or a chat window doesn't exist.
-- A stored script whose concept has no linked production task isn't done. Step 3 below (`production-task`) runs in the same session as the `PUT`, and the concept's `metadata.productionTask` holds the task id.- A hand-written script goes in with `PUT`, never regenerated. `POST` spends a model call. `PUT` validates against `videoScriptSchema` only. `beatCount` drives the runtime on the recording page, so it's the real bullet count including the cold open and the ask; `startsAt` on each block is cumulative beats times `BEAT_SECONDS`.
+- A stored script whose concept has no linked production task isn't done. Step 3 below (`production-task`) runs in the same session as the `PUT`, and the concept's `metadata.productionTask` holds the task id.- A hand-written script goes in with `PUT`, never regenerated. `POST` spends a model call. `PUT` validates against `videoScriptSchema` only. `beatCount` drives the runtime on the recording page, so it's the real bullet count including the cold open and the ask; `startsAt` on each block is cumulative beats times `BEAT_SECONDS`. A block's `spoken` is one string of `- ` bullet lines, never an array, so count beats with `.spoken | split("\n") | map(select(startswith("- "))) | length` (a jq `.spoken[]` dies `Cannot iterate over string`, TSK-3937).
 - A concept born outside the SEO flow passes `source`, and sends `"reportId": null` and `"seed": null` explicitly (a zod `.nullable().default(null)` still refuses an absent key here).
 
 ```bash
