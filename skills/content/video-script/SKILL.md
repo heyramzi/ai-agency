@@ -36,6 +36,12 @@ Done when the page is under 30 days old or was refreshed.
 
 **Series buy reach once.** Episode one is the reach event, later ones convert the audience it captured. 6 ran 17,874, 11,425, 4,144, 5,209, 960 and 2,258. Front-load accordingly.
 
+**The blocks are named for PAS: Pain, Attention, Solution, then Limit and Ask** (`Douleur`, `Attention`, `Solution`, `Limite`, `Appel` in French). Pain is their big pain on an object they own, with a real number, and explains nothing. Attention holds what they already tried and why it failed, what it costs if nothing changes, the promise, and one open loop the end closes. Solution is the mechanism and the steps, each opening on the pain it removes and ending on a visible state. Limit says when to call a pro. Ask is one request in the last 20 seconds. A script of "Step 1, Step 2" is a topic list. What each block owes: `references/writing-the-script.md`, "Structure".
+
+**Simplify until a beginner could say it back.** The video's job is to make them understand; the product follows from the trust that builds. Each notion gets an everyday analogy from an object the viewer owns, in one sentence before the rule (depreciation is the car losing value each year, and the tax office pays you back the wear). Each jargon word is defined the second it appears, or dropped when the sentence works without it. One idea and one key sentence per block, said again when the board changes. The board carries the numbers, the voice carries the meaning. The cold read (step 5) has to re-explain each notion in its own words after one hearing; where it stumbles, simplify again. Analogy against decoration: `humanizer`.
+
+**The product's place depends on the channel.** On the guide contains the product: the build is the product and the Ask names it. On a channel where the product isn't the guide's subject, it appears once, as a 3 to 5 beat interstitial read like a sponsor right after the most painful step to do by hand, and nowhere else, "in the app" included. That Ask is the next video, or a lead magnet once one exists, never the product again.
+
 ## Storing the script
 
 A video has exactly one script and it lives on its record. Saving it runs the arithmetic half of this page: beats against floor and ceiling, a word cap per beat, a why block first, second person outnumbering first in every block, one action in the ask, no throat-clearing transition, a visible state change ending each block. Change one and change the other in the same session. Slop and an off-register take are refused on save.

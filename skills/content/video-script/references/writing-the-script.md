@@ -1,6 +1,6 @@
 # Writing the long-form script
 
-Bullets, the beat budget, the block structure, the why, the teach block, and the argument video. `SKILL.md` holds what the measurements decided.
+Bullets, the beat budget, the PAS block structure, the product's place, the pain, the teach block, and the argument video. `SKILL.md` holds what the measurements decided.
 
 ## Every script ships as bullets
 
@@ -26,21 +26,25 @@ Bullets, the beat budget, the block structure, the why, the teach block, and the
 - Short of target means **missing beats**, never missing words: the exact click, the field name on screen, the number the viewer sees, the common mistake and its cost.
 - Record the word count as a reading and never as a target. The teleprompter paces in beats per minute.
 
-## Structure
+## Structure: Pain, Attention, Solution
 
-| Block | Share | Arc | What it does |
+Every body runs PAS, and the block names say which part they are: `Pain: ...`, `Attention: ...`, `Solution: ...`, then `Limit: ...` and `Ask: ...` (in French `Douleur : ...`, `Attention : ...`, `Solution : ...`, `Limite : ...`, `Appel : ...`). A script that reads "Step 1, Step 2" is a topic list, not a story. `reviewScript` takes a first block named for the why or the pain (`why|pain`, `pourquoi|douleur`) and an ask named `ask` or `appel` last.
+
+| Block | Share | Arc | What it owes |
 | --- | --- | --- | --- |
 | Cold open | 0:00-0:30 | | `video-hooks.md` |
-| The why | ~6% | Ordinary world, call | Why they need this and why now: a fear, named once and already true |
-| The failure | ~6% | Refusal, ordeal | Your own, told in full, in the buyer's words |
-| The stakes | ~5% | Cost of refusal | What the current way costs. One real number with its artefact |
-| The mechanism | ~14% | The gift | The thing that makes it work, named. Lead with it before the promise |
-| Build 1..n | ~50% | Road of trials | One idea per block, each ending in a state visible on screen |
-| The proof | ~11% | Return changed | The artefact doing the thing. 2 configurations from one input beat one screenshot |
-| The honest limit | ~4% | | Who this doesn't work for |
-| The ask | last 20s | | One outbound ask: a named product, a price and one link |
+| Pain | ~10% | Ordinary world, call | Their big pain, not the rule behind it: one object they own (the tax notice, the empty return, the spreadsheet, the accountant's bill), in their words, with a real number. What it feels like today and what it costs. Nothing is explained yet |
+| Attention | ~10% | Refusal, ordeal, cost of refusal | Make it worse and hook them: what they already tried and why it failed, what it costs if nothing changes (a real number with its artefact), then the exact promise of the video and one open loop that only the end closes. The viewer recognises themselves |
+| Solution | ~65% | The gift, road of trials, return changed | The mechanism named once, then the steps and the proof. Each Solution block opens on the pain it removes ("your problem was X, here's what makes it go away") and ends on a state visible on screen. The steps stay, but they serve the pain instead of being a list of subjects |
+| Interstitial | ~25s, once | | Only on a channel where the product isn't the guide's subject (below) |
+| Limit | ~4% | | Who this doesn't work for, and when to call a professional |
+| Ask | last 20s | | One ask, closing the open loop from Attention |
 
-The why is paid for out of the failure and the stakes. Without it the other 2 do its job badly: a broken morning is evidence, and evidence means something only to someone who already agreed it matters. **Every build ends on a visible state change**; a block ending on a sentence is a paragraph, one ending on the board looking different is a beat.
+**Where the product goes depends on the channel.**
+-: the build is the product, so it lives in the Solution blocks (the guide that contains the product, below), and the Ask is one outbound ask with a named product, a price and one link.
+- A channel where the product isn't the guide's subject: the product shows up once, as an `Interstitial` of 3 to 5 beats read like a sponsor by the creator, placed right after the most painful step to do by hand ("if you don't want to sort 52 bank lines by hand..."). It names the product, says what it does for that pain, points to the link in the description, and the thread picks up again. No 90-second demo, no click-by-click, and the product isn't named anywhere else, "in the app" included. The Ask is the channel's next video (the end screen that closes the open loop), or a lead magnet once one exists, never the product again.
+
+The Pain is paid for out of Attention: what they tried and what it costs. Without it the other 2 do its job badly: a broken morning is evidence, and evidence means something only to someone who already agreed it matters. **Every build ends on a visible state change**; a block ending on a sentence is a paragraph, one ending on the board looking different is a beat.
 
 ## The why, and the viewer as hero
 
@@ -49,16 +53,27 @@ The why is paid for out of the failure and the stakes. Without it the other 2 do
 - One lever per block, named in the brief. The Claude guide: fear in the why, shame-release in the failure, loss aversion in the stakes, nothing through the 4 builds, identity split closing the proof.
 - The viewer is the hero, you're the mentor: a scar and a gift, then out of the way ([storytelling](~/vibe-kit/ai-doc/references/storytelling.md), "The 5 moves"). `reviewScript` counts pronouns per block. "Our proposal skill takes the CRM record we created" is the mentor doing the work; "your own record, the one you filed 2 minutes ago" is the same demo with the hero inside. On the Claude guide, 2 of 10 blocks failed, both builds, 11 "our/my" against 4 "your".
 
-| Arc position | Block | Owes |
+| Arc position | PAS block | Owes |
 | --- | --- | --- |
-| Ordinary world, call | The why | One object they own plus the clock on it |
-| Refusal, ordeal | The failure | They already tried; your scar, 2 beats at most |
-| Cost of refusal | The stakes | Cost per week, measured, with the artefact |
-| The gift | The mechanism | The one portable idea, named once |
-| Road of trials | Build 1..n | One failure per block, fixed on camera, and the idea restated |
-| Return changed | The proof | The opening object replayed, changed; never a bare number |
+| Ordinary world, call | Pain | One object they own plus the clock on it |
+| Refusal, ordeal | Attention | They already tried; your scar, 2 beats at most |
+| Cost of refusal | Attention | Cost per week or per year, measured, with the artefact |
+| The gift | Solution, first block | The one portable idea, named once |
+| Road of trials | Solution, steps | One failure per block, fixed on camera, and the idea restated |
+| Return changed | Solution, proof | The opening object replayed, changed; never a bare number |
 
-**The why's beats** (11 at a 174-beat budget): the object they own now (the Monday morning, the chat window, a folder nobody else can open; pick one you can film twice, it returns at the end of the proof); what's already broken in their words from `conversion`; the consequence with a clock ("still true in 12 months", the one beat allowed to frighten, with a real number under it); the identity split, one sentence, letting them place themselves (telling them which side is patronising); the turn, one decision named and not yet explained. Then stop. A why that teaches has spent the mechanism's material.
+**The Pain's beats** (11 at a 174-beat budget): the object they own now (the Monday morning, the chat window, a folder nobody else can open; pick one you can film twice, it returns at the end of the proof); what's already broken in their words from `conversion`; the consequence with a clock ("still true in 12 months", the one beat allowed to frighten, with a real number under it); the identity split, one sentence, letting them place themselves (telling them which side is patronising); the turn, one decision named and not yet explained. Then stop. A why that teaches has spent the mechanism's material.
+
+## Simplify, then simplify again
+
+The video exists to make them understand. The product is a consequence: people trust the one who explains clearly, and they buy from the one they trust.
+
+- **Each notion gets an everyday analogy before its rule**, one sentence, built from an object the viewer owns. Depreciation is the car that loses value each year, and the tax office pays you back the wear. A carry-forward is a jar where you put aside what you can't use yet. The loan's capital is money you pay back to yourself, so there's nothing to deduct. A flat-rate regime is a phone plan, the itemised one is the detailed bill. The analogy explains a mechanism; a decorative image that replaces a fact stays banned (`humanizer`).
+- **A jargon word is defined the second it appears**, in everyday words ("the return is the form the business sends the tax office, and here the business is you"). If the thing can be said without the word, say it without.
+- **One idea per block, one key sentence that comes back** when the board changes, so the viewer can repeat it to someone.
+- **The board carries the numbers, the voice carries the meaning.** The drawing shows the structure (a funnel, a jar, a timeline); aloud, the rule and the one number that matters.
+- **The tone helps**: "here's how it works, and here's how you check it on yours", never "here's what the app does".
+- **The cold read re-explains each notion in its own words** after one hearing. Where it stumbles, simplify again.
 
 ## The teach block (53% of the script)
 
@@ -70,7 +85,7 @@ Read off Nick Saraev's `QoQBzR1NIqI` (4:10:42 long, 62,139 words in 35 chapters,
 - Define each term the moment it appears, in objects they own: "An IDE is a file explorer plus a notepad plus ChatGPT, in one." 4 seconds each.
 - Show it failing once per build, uncut, and fix it on camera (an error read out, 987 of 989 records processed). A block that ends working after showing it not working is a state change twice over.
 - When the block is a verdict on a tool, make the tool produce the number. Theo's memory video asked Claude Code what it stored: 3 writes per read, 26 of 45 files never opened. Ask before you've decided, and only what the tool can answer from its own data; a demo confirming an announced verdict reads as re-enactment.
-- The build is real work out of the business, never a toy: his agency site, a PandaDoc replacement and a classifier over 989 real emails at 0.36s each. It's the only version that can carry.
+- The build is real work out of the business, never a toy: his agency site, a PandaDoc replacement and a classifier over 989 real emails at 0.36s each. It's the only version that can carry. That rule holds where the product is the subject. Where it isn't, the build is the viewer's own case worked by hand, and the product waits for its one interstitial.
 - Cost in money and minutes, never a percentage: $17 a month; 35 minutes without a plan against 10 with. Never compute on screen.
 - Answer the dating problem in one sentence in the mechanism block: the screens will look different by the time you watch, what matters is where to find the current version (00:04:36).
 - Dictate the prompts and say why once: about 60 words a minute typed against about 200 spoken.
@@ -88,4 +103,4 @@ A thesis video has no screen or click; its failure mode is a chronology. Source:
 - Fence the prediction out loud, once ("now I'm going to play fortune teller"); the register switch is the permission.
 - Close by giving permission, then ask. Release the viewer, then the one outbound ask in the last 15 seconds. Ending on the bad news converts worse, and the ask doesn't move to fix it.
 
-Done when the shape matches the video (build or argument), the beat count is inside 158 to 185, and the save accepted the script.
+Done when the blocks are named Pain, Attention, Solution, Limit and Ask (or the argument shape), the product appears where its channel puts it, the beat count is inside 158 to 185, and the save accepted the script.
