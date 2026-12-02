@@ -84,7 +84,8 @@ the video back through Tella's MCP (same key, `https://api.tella.com/mcp`):
   with no blank, stretched or base-layout flash.
 - **Every cut join, by eye**: `editor-os tella frame <project> --seams` saves Tella's render (cuts and
   layouts drawn) 100 ms either side of each join to `.check/tella-frames/`. Open them: a jump in the
-  screen or a layout flash at a join shows there.
+  screen or a layout flash at a join shows there. It skips joins from cuts under 2 s (`--min-cut`), since a
+  trimmed take has one per silence trim: on the 47 min LMNP take it passed 100 frames without finishing (TSK-4055).
 - **The open**: `get_filmstrip` with `intervalMs: 250` over the first 3 s. The hook reads with the sound off.
 - **Every overlay**: a frame mid-overlay, with its alpha drawn and the face clear.
 - **The seams**: `get_clip_preview` returns an MP4 URL with the clip's audio. Cut each seam's few
