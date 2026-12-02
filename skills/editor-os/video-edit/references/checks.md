@@ -80,8 +80,11 @@ the video back through Tella's MCP (same key, `https://api.tella.com/mcp`):
 
 - **Every section change**: a frame just before, at and just after each section's start
   in one `get_filmstrip` per clip (`clipId`, `timesMs` on the clip's playback clock, `subtitles: true`),
-  or one `get_clip_frame` (`startTimeMs`) for a single still. Each shows its card's favorite, with no
-  blank, stretched or base-layout flash.
+  or `editor-os tella frame <project> --at <mm:ss>` for a single still. Each shows its card's favorite,
+  with no blank, stretched or base-layout flash.
+- **Every cut join, by eye**: `editor-os tella frame <project> --seams` saves Tella's render (cuts and
+  layouts drawn) 100 ms either side of each join to `.check/tella-frames/`. Open them: a jump in the
+  screen or a layout flash at a join shows there.
 - **The open**: `get_filmstrip` with `intervalMs: 250` over the first 3 s. The hook reads with the sound off.
 - **Every overlay**: a frame mid-overlay, with its alpha drawn and the face clear.
 - **The seams**: `get_clip_preview` returns an MP4 URL with the clip's audio. Cut each seam's few

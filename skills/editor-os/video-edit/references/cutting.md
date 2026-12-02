@@ -54,7 +54,7 @@ editor-os tella duplicate <project> --clip <id> [--brand <id>]   # copy, then th
 editor-os tella restore <project>                                # undo the last cut, trim-silence or place from tella/cuts.before.json
 ```
 
-`cut` prints every join Tella flags: a clipped word (speech runs into the cut) with the words that would land it on a pause, or a scrap of sound left. Listen to each. `restore` undoes only the last edit, so restore before the next `cut` when one went wrong.
+`cut` prints every join Tella flags: a clipped word (speech runs into the cut) with the words that would land it on a pause, or a scrap of sound left. Listen to each. A `Warning:` line means the cut landed but a kept word the edge snap took won't come back (Whisper timed it inside a cut word, like "et" inside "créé"): it prints the restore and re-cut that keep it. `restore` undoes only the last edit, so restore before the next `cut` when one went wrong.
 
 ## The local route cuts
 
