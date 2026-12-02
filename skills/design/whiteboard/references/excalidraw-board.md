@@ -95,6 +95,8 @@ Take a route as the last step of every board, unprompted, and say what landed an
 | Files | `pnpm build <board>` | `out/<board>.excalidraw`: drag onto Excalidraw or open in ExcalidrawZ (a file written into its iCloud folder doesn't appear) |
 | Contact sheet | `pnpm render all --scale 1 && pnpm gallery` | Find a board by sight; rebuild in the session that changes one |
 
+To show a board full screen before a take, open it once in `~/Applications/Excali.app` (`open -a ~/Applications/Excali.app <file>`) and set full screen once on System Events process `"excali"` (lowercase: `"Excali"` answers `Invalid index`). A full-screen window sits in its own space, so `count windows` reads 0 there and isn't a failure. After the first open, never quit, relaunch, `activate` or `open` another app: every such call pulls focus away from the screen the author is recording on (4 jumps in one take setup, TSK-4057, 2 Dec 2026). A relaunch with `open -a <app> <file>` shows no window; `open -n -a <app> --args <file>` does.
+
 Pushing is optional: a local build to copy or drag in is a full delivery. Mechanics: [delivery.md](delivery.md).
 
 ```bash
