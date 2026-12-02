@@ -44,6 +44,18 @@ A cut splits the paragraph; the removed half carries `isBlocked: true` (struck t
 - After `gaps close`, a needle can't cross the tau splits it made: write a second batch as per-tau pieces with `in` on any needle under 60 characters. **Cutting after stamping strands every card whose anchor tau the cut blocks** (25, both CTAs; `layout cards` prints `-`; only `--split` places a new live card). Cut first.
 - No verb for it? The clipboard carries the edit and ships Ignores: [clipboard.md](clipboard.md). A pass the CLI can't do is a verb to write.
 
+On Tella every cut goes through `editor-os tella`, never a scratch script. Each verb works on one clip (`--clip <id>`, needed only when the video has several), takes a project folder or a video id, and reads the clip back:
+
+```bash
+editor-os tella words <project> [--clip <id>]                    # index, start ms, end ms, word: the input for picking cuts
+editor-os tella cut <project> --words 262-269,301-305            # cut-by-transcript; a kept word the edge snap took is given back
+editor-os tella trim-silence <project> [--over 1.2] [--to 0.5]   # each pause between kept words over --over comes down to --to
+editor-os tella duplicate <project> --clip <id> [--brand <id>]   # copy, then the house crop and the brand's look on the copy
+editor-os tella restore <project>                                # undo the last cut, trim-silence or place from tella/cuts.before.json
+```
+
+`cut` prints every join Tella flags: a clipped word (speech runs into the cut) with the words that would land it on a pause, or a scrap of sound left. Listen to each. `restore` undoes only the last edit, so restore before the next `cut` when one went wrong.
+
 ## The local route cuts
 
 The transcript runs on the person's Mac, a few seconds a take, and nothing leaves the machine.
