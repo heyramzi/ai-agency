@@ -82,6 +82,9 @@ the video back through Tella's MCP (same key, `https://api.tella.com/mcp`):
   in one `get_filmstrip` per clip (`clipId`, `timesMs` on the clip's playback clock, `subtitles: true`),
   or `editor-os tella frame <project> --at <mm:ss>` for a single still. Each shows its card's favorite,
   with no blank, stretched or base-layout flash.
+  The strip is a base64 JPEG in the MCP result's `content` (the item with `type: "image"`), not in
+  `structuredContent`, which only lists the tiles; `mcpClient` returns `structuredContent`, so a script
+  reading the image through it gets `undefined` (`img.data`). Call the MCP raw for a strip.
 - **Every cut join, by eye**: `editor-os tella frame <project> --seams` saves Tella's render (cuts and
   layouts drawn) 100 ms either side of each join to `.check/tella-frames/`. Open them: a jump in the
   screen or a layout flash at a join shows there. It skips joins from cuts under 2 s (`--min-cut`), since a
