@@ -108,10 +108,31 @@ def pauses(script):
     return out
 
 
-def window(doc, a, b):
-    """Raw words starting between a and b seconds, each as text@start, a dropped one in [brackets]."""
-    return " ".join((f"[{w['text']}]" if w["dropped"] else w["text"]) + f"@{w['start']:.1f}"
-                    for w in _words(doc, False) if a <= w["start"] <= b)
+def live_time(doc, source, t):
+    """Where raw second t of a source plays in the cut, or None when a dropped range holds it."""
+    clock = 0.0
+    for r in doc["timeline"]["ranges"]:
+        if r["kept"] and r["source"] == source and r["start"] <= t < r["end"]:
+            return clock + t - r["start"]
+        if r["kept"]:
+            clock += r["end"] - r["start"]
+    return None
+
+
+def _clock(s):
+    return f"{int(s // 60)}:{s % 60:05.2f}"
+
+
+def window(doc, a, b, live=False):
+    """Raw words starting between a and b seconds as text@start (plus /m:ss.ss live), a dropped one in [brackets]."""
+    out = []
+    for w in _words(doc, False):
+        if a <= w["start"] <= b:
+            at = f"@{w['start']:.1f}"
+            if live and not w["dropped"]:
+                at += "/" + _clock(live_time(doc, w["source"], w["start"]))
+            out.append((f"[{w['text']}]" if w["dropped"] else w["text"]) + at)
+    return " ".join(out)
 
 
 def _span(args):
@@ -122,10 +143,11 @@ def _span(args):
 if __name__ == "__main__":
     import sys
     if len(sys.argv) < 3:
-        sys.exit("usage: editwords.py <edit.json> <from> <to>   (also \"from to\" or from-to; repeat for more spans)")
+        sys.exit("usage: editwords.py <edit.json> <from> <to> [--live]   (also \"from to\" or from-to; --live adds each kept word's time in the cut)")
     doc = json.load(open(sys.argv[1]))
-    nums = _span(sys.argv[2:])
+    live = "--live" in sys.argv
+    nums = _span([a for a in sys.argv[2:] if a != "--live"])
     if len(nums) % 2:
         sys.exit(f"editwords.py: {len(nums)} numbers, need from/to pairs")
     for a, b in zip(nums[::2], nums[1::2]):
-        print(f"{_seconds(a)}-{_seconds(b)}: {window(doc, a, b)}")
+        print(f"{_seconds(a)}-{_seconds(b)}: {window(doc, a, b, live)}")
