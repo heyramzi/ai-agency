@@ -106,3 +106,26 @@ def pauses(script):
             out.append((b["start"] - a["end"], a["text"], b["text"],
                         f"{clip}{_seconds(a['end'])}-{_seconds(b['start'])}"))
     return out
+
+
+def window(doc, a, b):
+    """Raw words starting between a and b seconds, each as text@start, a dropped one in [brackets]."""
+    return " ".join((f"[{w['text']}]" if w["dropped"] else w["text"]) + f"@{w['start']:.1f}"
+                    for w in _words(doc, False) if a <= w["start"] <= b)
+
+
+def _span(args):
+    """Seconds from `a b`, `"a b"` or `a-b`, however the shell split them."""
+    return [float(x) for x in " ".join(args).replace("-", " ").split()]
+
+
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) < 3:
+        sys.exit("usage: editwords.py <edit.json> <from> <to>   (also \"from to\" or from-to; repeat for more spans)")
+    doc = json.load(open(sys.argv[1]))
+    nums = _span(sys.argv[2:])
+    if len(nums) % 2:
+        sys.exit(f"editwords.py: {len(nums)} numbers, need from/to pairs")
+    for a, b in zip(nums[::2], nums[1::2]):
+        print(f"{_seconds(a)}-{_seconds(b)}: {window(doc, a, b)}")
