@@ -22,7 +22,10 @@ beat that names a tool, object, screen or place is `broll`'s, and motion goes on
 This isn't a general video skill. Getting clips into the editor and placed at a phrase is `video-edit`, and writing the
 read is `video-script`. The vendored Remotion references (`references/remotion/remotion-*/REFERENCE.md`, one
 folder per job) are the engine and hold no taste: one that seems to contradict this file is describing a
-default. To re-vendor, replace the `remotion/` folder whole from the published agent-skills package.
+default. To re-vendor, replace the `remotion-*` folders whole from
+[remotion-dev/skills](https://github.com/remotion-dev/skills) `skills/remotion-best-practices/` (its router
+`SKILL.md` is this file), then point each `../SKILL.md` link at `../../../SKILL.md`. Last refresh 4 Dec
+2026, upstream `10b5cd0`, Remotion 4.0.548.
 
 ## 5 rules that outrank the rest
 

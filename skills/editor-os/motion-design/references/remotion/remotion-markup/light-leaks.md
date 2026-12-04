@@ -5,13 +5,6 @@ metadata:
   tags: light-leaks, overlays, effects, transitions
 ---
 
-## Contents
-
-[Light Leaks](#light-leaks), [Prerequisites](#prerequisites),
-[Light leak overlay component](#light-leak-overlay-component),
-[Basic usage with TransitionSeries](#basic-usage-with-transitionseries), [Options](#options),
-[Customizing the look](#customizing-the-look), [Standalone usage](#standalone-usage)
-
 ## Light Leaks
 
 This only works from Remotion 4.0.500 and up. Use `npx remotion versions` to check your Remotion version and `npx remotion upgrade` to upgrade your Remotion version.
@@ -100,13 +93,11 @@ import {TransitionSeries} from '@remotion/transitions';
 The overlay component can also be used outside of `<TransitionSeries>` as a decorative layer in any composition:
 
 ```tsx
-import {AbsoluteFill} from 'remotion';
-
 const MyComp: React.FC = () => (
-  <AbsoluteFill>
+  <>
     <MyContent />
     <LightLeakOverlay seed={3} />
-  </AbsoluteFill>
+  </>
 );
 ```
 

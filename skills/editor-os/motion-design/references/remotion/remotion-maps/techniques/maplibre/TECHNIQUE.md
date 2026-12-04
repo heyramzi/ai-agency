@@ -5,20 +5,13 @@ metadata:
   tags: map, map animation, maplibre, turf, geojson, route animation
 ---
 
-## Contents
-
-[Core rules](#core-rules), [Prerequisites](#prerequisites), [Basic map example](#basic-map-example),
-[Animated flight route example](#animated-flight-route-example),
-[Camera guidance](#camera-guidance), [Lines](#lines), [Markers and labels](#markers-and-labels),
-[Styles](#styles), [Rendering](#rendering)
-
 Use MapLibre GL JS for rendering maps in Remotion. Use Turf for geospatial operations such as great-circle routes, distances, slicing lines, and positions along routes.
 
 ## Core rules
 
 - Prefer `@turf/turf` for geospatial work. Do not hand-roll distance, great-circle, route slicing, or coordinate interpolation unless the user explicitly needs a custom non-geodesic effect.
 - Use GeoJSON sources and MapLibre layers for lines, markers, and labels. Avoid DOM `Marker` elements unless the user specifically asks for HTML markers.
-- Keep the live map camera static by default. Before moving it on every frame, read [moving-map stability](../../references/render-stability.md). Prefer a fixed map plate for satellite imagery, hillshade, or a modest 2D reframe.
+- Keep the live map camera static by default. Before moving it on every frame, read [moving-map stability](references/render-stability.md). Prefer a fixed map plate for satellite imagery, hillshade, or a modest 2D reframe.
 - Use a live per-frame camera only after rendering a short MP4 and checking for shimmer. This 2D technique does not provide genuine terrain, pitch, bearing, or banking.
 - Disable non-deterministic map behavior: `interactive: false`, `fadeDuration: 0`.
 - Drive animation from `useCurrentFrame()`; do not use CSS transitions or browser-timed animation.
@@ -69,8 +62,8 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 
 ```tsx
 import {useEffect, useRef, useState} from 'react';
-import {AbsoluteFill, useDelayRender, useVideoConfig} from 'remotion';
-import maplibregl from 'maplibre-gl';
+import {useDelayRender, useVideoConfig} from 'remotion';
+import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
 const zurich: [number, number] = [8.5417, 47.3769];
@@ -85,6 +78,15 @@ export const MyComposition = () => {
 		if (!containerRef.current) {
 			return;
 		}
+
+		maplibregl.setWorkerUrl(
+			URL.createObjectURL(
+				new Blob(
+					[`import "https://unpkg.com/maplibre-gl@${maplibregl.getVersion()}/dist/maplibre-gl-worker.mjs";`],
+					{type: 'text/javascript'},
+				),
+			),
+		);
 
 		const mapInstance = new maplibregl.Map({
 			container: containerRef.current,
@@ -108,9 +110,9 @@ export const MyComposition = () => {
 	}, [continueRender, loadingHandle]);
 
 	return (
-		<AbsoluteFill>
+		<>
 			<div ref={containerRef} style={{width, height, position: 'absolute'}} />
-		</AbsoluteFill>
+		</>
 	);
 };
 ```
@@ -138,7 +140,8 @@ import {
 	useDelayRender,
 	useVideoConfig,
 } from 'remotion';
-import maplibregl, {type GeoJSONSource, type Map} from 'maplibre-gl';
+import * as maplibregl from 'maplibre-gl';
+import {type GeoJSONSource, type Map} from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
 const zurich: [number, number] = [8.5417, 47.3769];
@@ -220,6 +223,15 @@ export const MyComposition = () => {
 		if (!containerRef.current) {
 			return;
 		}
+
+		maplibregl.setWorkerUrl(
+			URL.createObjectURL(
+				new Blob(
+					[`import "https://unpkg.com/maplibre-gl@${maplibregl.getVersion()}/dist/maplibre-gl-worker.mjs";`],
+					{type: 'text/javascript'},
+				),
+			),
+		);
 
 		const mapInstance = new maplibregl.Map({
 			container: containerRef.current,
