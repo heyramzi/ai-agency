@@ -67,6 +67,7 @@ A teaching board follows one worked case (`video-script`, `writing-the-script.md
   least 3 per board, placed with `wb image`. Text alone reads as a slide deck.
 - One shape per concept, no 2 neighbours alike without a reason. Before/after, steps,
   pyramid, flowchart and table are 5 different shapes because they're 5 different ideas.
+- One focus per frame, 3 elements at most in view while the voice talks. The Locameublé 02 frames each held 5 zones at once (the case card, the micro-BIC and réel columns, the step's drawing, the funnel, a BOFIP capture), and at phone size half the labels were unreadable and the eye had nowhere to land (reviewed 3 Dec 2026, TSK-4136). The case card and any running total leave the frame and come back on the beat that uses them. A source capture (BOFIP, a law) gets its own full-screen zoom for 2 seconds, never a thumbnail in a corner. Each frame has one big number, the one the voice is saying.
 - Readable at screen-share zoom. A frame gets recorded zoomed to fill 1920x1080, so a label
   that can't be read in the frame's PNG at that size gets cut or enlarged.
 - Colour means something. One accent for questions (the flowchart diamonds), one for end
@@ -104,3 +105,4 @@ out; don't fill it.
 11. `humanizer` exits 0 on every label.
 12. The case card is drawn before the first result, and every number on the board traces to a line of it.
 13. Read the script beat by beat beside the frames: no spoken number, notion or analogy without an element revealed on that beat, and no frame left mostly empty while the voice runs.
+14. Shrink each frame's PNG to 390 px wide: its one focus and its big number still read, and no more than 3 elements share the view on any beat.

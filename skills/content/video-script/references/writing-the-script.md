@@ -58,6 +58,10 @@ A teaching video runs on one worked case, and the viewer has to know they're ins
 - **No reintroducing.** The case is set up once. A second "take this flat, say it's yours" in Solution means the Pain didn't set it up.
 - **Nothing aloud without its drawing.** Each spoken number, each notion and each analogy has an element on the board revealed on that beat. The cold read (step 5) checks this too: give it the board labels with the script, and it flags any beat that talks over nothing.
 
+## What the takes showed
+
+
+- **The self-introduction is one sentence, written in full**, name and why you're credible, nothing else. On a channel with an interstitial, the product isn't in it.- **The cold open's first number is exact, inside 15 seconds.** A vague amount ("thousands of euros") is a placeholder for the real one.- **One form of address, the script's.** Write every bullet in it, the interstitial and the ask included, since those are where it slips.- **The first 30 seconds are learned by heart, the rest is spoken from the bullets.** Restarting a sentence 3 or 4 times is fine for the edit, but it happens on lines that aren't settled. A true lived anecdote makes the strongest open, so the cold open asks for one when it exists.
 ## The why, and the viewer as hero
 
 - The lever is fear, already true. Name what's broken today, load the consequence, stop and let them answer (lever table: `video-hooks.md`). An invented stake is the one thing that can cost the account.
