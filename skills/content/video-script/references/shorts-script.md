@@ -3,8 +3,8 @@
 One reference for the whole job: the structure, the corpus of hooks that ran, and the note shape.
 A Short written with none of them loaded comes out as an essay paragraph. So
 the pieces specific to a whole Short live here, and this is the one to load when somebody says
-"create a short". The truth rule and the voice pass are the trunk's, in `SKILL.md`, and outrank
-everything here.
+"create a short". The novice test, the truth rule and the voice pass are the trunk's, in
+`SKILL.md`, and outrank everything here.
 
 ## The job
 
@@ -29,7 +29,7 @@ Read this before the first line. It's what the numbers say, and it outranks ever
 - **Open on a loss on the viewer's own money, with its size.** "Plus de 95 % des taxes foncières sont erronées", "jusqu'à 43 % d'impôts sur vos loyers", "pas un, pas deux, mais trois impôts". Deadline-and-hassle openers ("ton avis se paie avant le 15, tu le trouves pas") carry no loss. Good news ("pas perdu") carries none until a wrong belief puts money at risk.
 - **Show a common mistake being made, and someone stopping it.** Within one creator, the tax winners are a person about to lose money on a belief the viewer holds: the raise that "pushes you into a higher bracket", the refund that's "a good thing", the whole loan payment put down as a charge. The flops from the same creators explain a topic ("this video is about how taxes work", "a 401k is a retirement account...").
 - **One idea, one worked example in round numbers, computed out loud.** "1 000 € à 1,2, ça fait 1 200." Never cents (6 655,60 €), never 3 points plus exceptions.
-- **No definitions.** "Exonéré, ça veut dire...", "La liasse, c'est le formulaire..." stop the Short dead. If a word needs a gloss, the consequence carries it ("tu deviens propriétaire, donc ça se déduit pas").
+- **No term that needs a definition.** "Exonéré, ça veut dire...", "La liasse, c'est le formulaire..." stop the Short dead, so say the thing in plain words and leave the term out ("le formulaire de ta location", "tu deviens propriétaire, donc ça se déduit pas").
 - **An enemy helps.** The tax office's mistake, a bug, a paid offer for something free. The creator is on the viewer's side.
 - **News and reform travel furthest** (Dougs on reform, 21k to 31k on a small sample). E-invoicing Shorts stay under 9k even at Dougs, so that topic gets the money angle (don't pay for it) or doesn't get made.
 
@@ -77,7 +77,7 @@ Read this before the first line. It's what the numbers say, and it outranks ever
    failing items once and fix the real ones, never rewrite in a loop to raise the score. Its letter
    ranks the score against competitor scripts, so a weak pool turns a weak hook into a B+ (the old
    "Short CFE 6" draft got 72 = B+ with a 21-word setup opener, TSK-3958). It doesn't track breakout (rank correlation -0.06 on 20 competitor Shorts) and gave S12 a B- when the author called it unreadable. The test is "What makes a Short work"
-   above, then reading it out loud to someone who's never heard of the subject. A batch fanned out to subagents goes to `video-producer`, never general-purpose.
+   above, then the novice check in `SKILL.md`. A batch fanned out to subagents goes to `video-producer`, never general-purpose.
 6. **Take the code** off `social`'s `scripts/ledger.json` plus the closed Socials tasks,
    never off memory. Then file it in CutKit, never Apple Notes. The script library is CutKit,
    so it's on his phone's teleprompter:
@@ -116,7 +116,7 @@ After the take, the coding, the edit and the scheduling are `social`'s `referenc
 - [ ] The 3 surfaces (frame, burned text and spoken line) make one claim
 - [ ] The clean read works out loud, the middle is bullets, and the ends are written word for word
 - [ ] The anchor Short is named in the brief, with its breakout and URL
-- [ ] The cold read named the action with its tools, and its hardest sentence got rewritten
+- [ ] The cold read, knowing nothing of the topic, said back what it said, why it matters and the action with its tools, and its hardest sentence got rewritten
 - [ ] The gate ran on `--register=shorts`, and every hit left in is one you'd defend out loud
 - [ ] The CTA's artefact exists, or the re-check block says it gets made before publishing
 - [ ] Every line that shows something has its real screen, drawn clip or face in the task's `ON SCREEN` list, and the overlays are rendered or briefed to `motion-designer`

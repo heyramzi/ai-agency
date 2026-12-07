@@ -5,18 +5,18 @@ Bullets, the beat budget, the PAS block structure, the product's place, the pain
 ## Every script ships as bullets
 
 
-**A bullet is one sentence the way he'd say it aloud:** under 25 words, contracted, linked by "and", "so" and "because", talking to "you". It fails both ways: 30 to 50 word bullets can't be recorded, and clipped fragments ("Paste the line. Press return. Let it run.") don't sound natural.
+**A bullet is one sentence the way he'd say it aloud:** one idea, under 25 words, contracted, a reason tied on with "so" or "because", talking to "you". It fails both ways: 30 to 50 word bullets can't be recorded, and clipped fragments ("Paste the line. Press return. Let it run.") don't sound natural. The novice test in `SKILL.md` comes first.
 
 | Too clipped | One spoken sentence | Too long |
 | --- | --- | --- |
 | `- Settings, App Center, MCP Servers. The panel is new.` | `- Open Settings, then App Center, and you'll see a panel called MCP Servers that's new this month.` | `- This one does not get finished on camera, and the reason is the point rather than a skipped step, because...` |
 
 - The save is the gate. `concepts script <id> --file` refuses a banned phrase or beats off the `spoken` register (16 to 34 words a sentence, contractions, chaining, "you") and names every hit. Rewrite what it names and save again.
-- One bullet per beat, in spoken order; sub-bullets for parts, on-screen notes or an open question.
+- One bullet per beat, in spoken order, and nothing in `spoken` that isn't said aloud. Screen notes go in `onScreen`, open questions in the brief.
 - No stage directions. "Land it:", "Say it plainly:", "The turn:" read as a director talking to talent, and the talent is the author.
 - 3 things are written in full, in quotes, past the word cap: the cold open, the closing ask, and any measured number, spoken exactly.
 - Editorial notes stay prose outside the list.
-- Spoken, not written. Out loud he runs 24.5 words a sentence against 7.5 written and chains at 2 to 3 times the written rate (`humanizer`, `references/voice-measured.md`, opened before the first bullet: a script that cleared every gate was still rejected for 8-word declaratives). A run of short declaratives is the written cadence read out. Use the real noun and numbers with the artefact that proves them.
+- Spoken, not written: a run of 8-word declaratives is the written cadence read out, and a script that cleared every gate was rejected for it (`humanizer`, `references/voice-measured.md`, opened before the first bullet).
 - Camera language outside, mechanics inside. On camera use the founder's words ("batches, sprints of one week", "billable time"); Points, the slipped tag and the space model are named only inside a teach block that's showing them. The why, failure, stakes and ask stay in camera language.
 
 ## The beat budget
@@ -53,7 +53,7 @@ A teaching video runs on one worked case, and the viewer has to know they're ins
 - **Say out loud that it's an example, and set it up in full before the first result.** "Let's take one case and follow it to the end" comes in the Pain, in 3 to 5 beats: who, what they bought, for how much, how they paid for it (loan amount, rate, length, monthly payment), what comes in each month, and the one fact that makes it hurt (the payment is bigger than the rent). The viewer steps into the case ("say it's yours"). A number from the case never appears before the case does.
 - **The case card goes on the board first and stays.** One card, top left, drawn as the case's object (a flat with its key, a loan slip), holding every input the video uses. Each later number on the board traces back to a line on that card, and the voice points at the card when it uses one.
 - **Each result is built in front of them, never dropped.** A headline number in the hook ("2,187 €") is fine as a teaser, but the block that explains it rebuilds it from the card on the board, one line per step, before moving on.
-- **Every block opens by picking up the last one.** Its first beat says where we are in the case and why this step comes next ("so 6,000 € are still in the funnel, and now your loan comes in"), never a new subject from nowhere. Read the first beats in order: they have to tell the whole story alone. If one could be swapped with another, the thread is broken.
+- **Every block opens by picking up the last one** (novice rule 4). Read the first beats in order: they tell the whole story alone, and if 2 could swap, the thread is broken.
 - **No explaining in Attention.** The rule behind the pain (the 50% flat rate, the 2 taxes) belongs to the Solution block that builds it. Attention only says what they tried, what it costs and what the video promises.
 - **No reintroducing.** The case is set up once. A second "take this flat, say it's yours" in Solution means the Pain didn't set it up.
 - **Nothing aloud without its drawing.** Each spoken number, each notion and each analogy has an element on the board revealed on that beat. The cold read (step 5) checks this too: give it the board labels with the script, and it flags any beat that talks over nothing.
@@ -80,16 +80,12 @@ A teaching video runs on one worked case, and the viewer has to know they're ins
 
 **The Pain's beats** (11 at a 174-beat budget): the object they own now (the Monday morning, the chat window, a folder nobody else can open; pick one you can film twice, it returns at the end of the proof); what's already broken in their words from `conversion`; the consequence with a clock ("still true in 12 months", the one beat allowed to frighten, with a real number under it); the identity split, one sentence, letting them place themselves (telling them which side is patronising); the turn, one decision named and not yet explained. Then stop. A why that teaches has spent the mechanism's material.
 
-## Simplify, then simplify again
+## Simplify for the novice
 
-The video exists to make them understand. The product is a consequence: people trust the one who explains clearly, and they buy from the one they trust.
+The video exists to make them understand, and the product follows from the trust that builds. The rules are the novice test in `SKILL.md`. In a body they add 2 things:
 
-- **Each notion gets an everyday analogy before its rule**, one sentence, built from an object the viewer owns. Depreciation is the car that loses value each year, and the tax office pays you back the wear. A carry-forward is a jar where you put aside what you can't use yet. The loan's capital is money you pay back to yourself, so there's nothing to deduct. A flat-rate regime is a phone plan, the itemised one is the detailed bill. The analogy explains a mechanism; a decorative image that replaces a fact stays banned (`humanizer`).
-- **A jargon word is defined the second it appears**, in everyday words ("the return is the form the business sends the tax office, and here the business is you"). If the thing can be said without the word, say it without.
-- **One idea per block, one key sentence that comes back** when the board changes, so the viewer can repeat it to someone.
-- **The board carries the numbers, the voice carries the meaning.** The drawing shows the structure (a funnel, a jar, a timeline); aloud, the rule and the one number that matters.
-- **The tone helps**: "here's how it works, and here's how you check it on yours", never "here's what the app does".
-- **The cold read re-explains each notion in its own words** after one hearing. Where it stumbles, simplify again.
+- **Explain in literal words, then name.** "The form your rental business sends the tax office each May. It's called the liasse." A comparison comes only where that fails, once per block at most, and the board draws the literal thing (a form, a column of numbers), not the image.
+- **One key sentence per block that comes back** when the board changes, so the viewer can repeat it. The board carries the numbers, the voice carries the meaning.
 
 ## The teach block (53% of the script)
 
@@ -98,7 +94,6 @@ Read off Nick Saraev's `QoQBzR1NIqI` (4:10:42 long, 62,139 words in 35 chapters,
 - One portable idea, restated at the close of every build. His 4 hours run on one loop, named at 00:39:35: give it the task, let it do it and make it verify. One idea restated 6 times holds longer than 6 ideas listed once. Name it in the mechanism block, point at it as each build lands.
 - Open each block on its line, close on it. It carries a third to a half of the idea (a sentence holding the whole block is a slogan nobody says), returns in nearly the same words (a coached client closed on "we go where the money flows" 5 times), and returns on the beat where the build lands and not on the last beat, which is the seam. Source: Joseph Tsar, unmeasured.
 - Draw the abstraction on the same screen (a ship with a stiff rudder for why the instruction file steers everything; a staircase from 80% to 100% for why speed beats one-shot accuracy). The `whiteboard` skill builds them. Drawing on the shared screen isn't b-roll, so it survives.
-- Define each term the moment it appears, in objects they own: "An IDE is a file explorer plus a notepad plus ChatGPT, in one." 4 seconds each.
 - Show it failing once per build, uncut, and fix it on camera (an error read out, 987 of 989 records processed). A block that ends working after showing it not working is a state change twice over.
 - When the block is a verdict on a tool, make the tool produce the number. Theo's memory video asked Claude Code what it stored: 3 writes per read, 26 of 45 files never opened. Ask before you've decided, and only what the tool can answer from its own data; a demo confirming an announced verdict reads as re-enactment.
 - The build is real work out of the business, never a toy: his agency site, a PandaDoc replacement and a classifier over 989 real emails at 0.36s each. It's the only version that can carry. That rule holds where the product is the subject. Where it isn't, the build is the viewer's own case worked by hand, and the product waits for its one interstitial.
