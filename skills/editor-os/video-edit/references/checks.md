@@ -72,6 +72,11 @@ W1 to W7 read straight off the doctrine verdicts so the score can't disagree wit
   failing cut also gets a filmstrip PNG for a visual jump or a hidden caption, which no number
   catches. Fix, save once, and check again. After 3 tries that still fail, stop and tell the person
   which cuts and why, in plain words. They only polish, so they never see a preview that failed.
+- Every final that lands is also kept as `versions/v<N>.mp4`, so a new final never loses an earlier
+  cut. Label it when you ask: `editor-os final <name> --summary "<what changed>" --change "<one>"`;
+  with no label it says what moved since the last version. `editor-os versions <name>` lists them
+  newest first, and `--restore <n>` puts vN back as `cut.mp4` without rewinding the edit, so the
+  next final renders the edit as it is now.
 
 ## The Tella route checks
 
