@@ -50,7 +50,7 @@ Cialdini chooses the shape and is never named on camera: commitment ("open it", 
 
 ## The 5 mechanisms
 
-Name one before writing, because an unnamed hook is usually 2 fighting.
+Name one before writing, because an unnamed hook is usually 2 fighting. Whichever you pick, the hook is contrarian first: it breaks a belief the viewer holds, or it opens nothing (`hook-library.md`, First principle). Stuck, default to the one, the best, the worst or the only.
 
 | Mechanism | Works by | Fails when |
 | --- | --- | --- |
