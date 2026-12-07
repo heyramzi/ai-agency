@@ -37,6 +37,15 @@ terra ring for the one number that matters. Sharp shapes and a saturated fill be
 read as a UI component, not a drawing. In Whimsical, pass `deco: "outline"` with the hue and keep
 notes white or smoke.
 
+**A real thing is drawn from real geometry, never by hand.** A map of France, a country, a region, a
+city plan, a logo or a cerfa takes its outline from a source file: a GeoJSON (France:
+`gregoiredavid/france-geojson`, `metropole-version-simplifiee.geojson`), an SVG path or the real
+document. Project it (equirectangular at the mid latitude for a country), simplify it to about 150 to
+200 points, and paste the points as a `line` in the board source with the source named in a comment.
+It stays a stroke in the hand look, so the board still reads as one drawing. A 17-corner polygon
+"from Dunkerque, Alsace, the Alps" read as a blob, not France, and the author asked for the real shape
+(Locameublé 05, TSK-4301, 7 Dec 2026).
+
 ## Colour and layout
 
 - **One hue per concept** from `HUES` (`indigo`, `amber`, `rose`, `green`, `teal`, `violet`; each is
