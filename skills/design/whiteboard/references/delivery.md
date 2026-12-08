@@ -7,8 +7,14 @@ The mechanics behind the room route are below.
 
 It carries the AES key in its fragment, so anyone who reads it off the screen can join. Keep it out
 of frame, take it from the user each session instead of storing it, and leave it out of every summary.
-`WHITEBOARD_ROOM` in `tool/.env` is the room, quoted. If it's missing, ask for the link
+`WHITEBOARD_ROOM` in `tool/.env` is the room, quoted. Each video starts a new Live Collaboration
+session and puts its link there. If it's missing, ask for the link
 once and pass it as `--room` for that run rather than writing it to disk.
+
+**One room per video.** A room that held every past video grew to a 120,000 px canvas with full-size
+screenshots, and the iPad crawled redrawing it (TSK-4332, 8 Dec 2026). Start each recording in a
+new room. The old one keeps its content at its old link. `push-file` also shrinks PNG and JPEG
+images to a 1600 px long edge before upload.
 
 ## Bands, banners, reading the canvas back
 
@@ -40,7 +46,7 @@ push, and first when somebody says a board is missing: it can be on the canvas a
 The room holds work no repo knows about: other products' screenshots, a morning of Pencil
 annotation. Clear, erase or reset nothing to make room, and write no command that does. Clearing a
 band to "replace" a board took Wavenote's screenshots off the room on its first run, because the
-band held two boards and one was being replaced.
+band held two boards and one was being replaced. A clean canvas is a new room, never a cleared one.
 
 ## Element order is the talk track
 

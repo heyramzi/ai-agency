@@ -9,6 +9,11 @@ pnpm build [<board>]                       # to out/
 pnpm push <board> --room '<link>' --pace 700
 ```
 
+**One room per video.** One room that held every past video grew to a 120,000 px canvas and the
+iPad crawled (TSK-4332).Before a recording, start a new Live Collaboration session, put its link in `WHITEBOARD_ROOM`, open
+it on the iPad, then `pnpm push <piece>`.
+ Nothing clears a room: a new room is how you start clean.
+
 `README.md` in that folder owns the protocol and why Excalidraw: **read it before changing `src/`.**
 
 ## The `.excalidraw` file is build output
