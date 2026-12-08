@@ -44,6 +44,9 @@ the render path copy the execution rules. **Change one, change the others in the
 5. Write the words, 5 wordings, formulas and ban list in
    [`references/copy.md`](references/copy.md). The frame opens the loop; the title is read second
    or not at all. Done when the 2 survivors each make a claim and neither restates the title.
+   A music or ambient mix is the exception: count the words on the niche's top 10 thumbnails and
+   match them, usually 1 or 2 ("deep focus."). A 7-word mood line on Seam Radio 001 got sent back
+   for exactly this (TSK-4363, 8 Dec 2026).
 6. Set the plate and fill a template. Canvas 1280x720, judged at 320x180. Pick the template
    before writing a word of the frame: `tsx scripts/thumbnail-template.ts list` from `app/`, then
    [`references/templates.md`](references/templates.md). A concept naming none is unfinished.
