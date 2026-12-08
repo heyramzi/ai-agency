@@ -13,7 +13,7 @@ The skill has 4 branches on one trunk. What to make next (the 6 pipes, the 4 gat
 
 ## The novice test
 
-Write every line to these 7 rules. Plain words themselves are `humanizer`'s ("Plain words, never thin ideas"); these are what a script adds.
+Write every line to these 8 rules. Plain words themselves are `humanizer`'s ("Plain words, never thin ideas"); these are what a script adds.
 
 1. **One idea per sentence.** A second "and" usually starts a second idea, so split there. "So" and "because" may tie a reason to its idea.
 2. **One new term per sentence, explained in plain words before it's used.** Say what the thing is, then give its name. A term the sentence works without gets dropped, and in a Short it always does.
@@ -22,10 +22,11 @@ Write every line to these 7 rules. Plain words themselves are `humanizer`'s ("Pl
 5. **The hook (the cold open, a Short's first lines) works with zero prior knowledge.** Later blocks lean on what earlier ones explained, never on more. No form, box number, term or mechanism the viewer has to know already. The stake is said in their words: money they lose, a letter they get.
 6. **Native spoken language.** Each sentence is what a native speaker says to a friend, never phrasing translated from another language or lifted from the official text. French: `humanizer`'s `references/french-spoken.md`.
 7. **Teleprompter copy.** One sentence per bullet, one number per sentence at most, codes and breakdowns on screen. The reading copy (a block's `spoken`, a Short's clean read) holds only words said aloud: no heading, stage note or screen note. Those go in `onScreen` or the task.
+8. **The example is nobody's.** Tell the worked case in "on" and "notre" ("on a un T2 à 180 000 €, on a emprunté 160 000 €"), never "ton prêt" or "ta mensualité": the viewer has no such loan, and a figure that isn't theirs reads as an error (Locameublé 07's opening, and all 5 takes said "on"). "Tu" is for what they do and what they might think. Each figure comes with its inputs the first time it's said ("9 000, c'est 750 fois 12"), and a number's origin is never put off.
 
-**The check, before storing.** Read each block as someone who has never heard of the topic. After it, they can say back what it said, why it matters to them, and where the video goes next. A block that misses one of the 3 gets rewritten, not patched. The cold read (trunk step 5) asks the same 3 questions per block.
+**The check, before storing.** Read each block as someone who has never heard of the topic. After it, they can say back what it said, why it matters to them, and where the video goes next. A block that misses one of the 3 gets rewritten, not patched. The cold read (trunk step 5) asks the same 3, plus whose each figure is.
 
-**The failure case.** 7 images in one video (jars, a map, a photo, a scale, a coupon, a car, a subscription), so the viewer decoded the picture and then the concept. Calqued French ("ta réserve prend une date de fin", "ton report vit ailleurs", "fait tomber la balance juste", "Ton premier problème, c'était..."). A hook that needed the whole tax mechanism ("-6 152 €, déficit comptable") before anyone knew what the form was. Sentences chained with "et... et", 3 box codes in one line, terms used before they were explained, and no line saying where we were.
+**The failure case.** 7 images in one video (jars, a map, a scale, a coupon, a car...), so the viewer decoded the picture and then the concept. Calqued French ("ta réserve prend une date de fin", "fait tomber la balance juste"). A hook that needed the whole tax mechanism ("-6 152 €, déficit comptable") before anyone knew what the form was. Chained sentences, 3 box codes in one line, terms before their explanation, and no line saying where we were.
 
 ## The trunk
 
@@ -40,7 +41,7 @@ Done when the page is under 30 days old or was refreshed.
 
 **4. 6 story locks** over the finished bullets, one pass each, no beat moving: `references/story-locks.md`. On a body, 3 land hardest: thought narration, embedded truths and contrast words. They buy retention, not reach (the best held in 9 of 13 channels, a coin). Cap the negation pivot ("it's not a project, it's a wish") at one per script, short and concrete; several in 90 seconds is the loudest sign a machine wrote it.
 
-**5. Cold read (mandatory gate).** Give the finished script to a fresh Haiku subagent with no context, told it knows nothing about the topic. For each block it says what the block said, why it matters and where the video goes next. Then it names the whole thread, the action with its tools and whether it could do it tonight, and quotes the hardest sentence and every image it had to decode. Rewrite what it can't say back before delivering. It reads and never writes. It caught a script CutKit graded B- that the author called unreadable. It tests understanding, not reach (a 66x breakout got 2/5 because it shows its code on screen), so the anchor decides structure. Done when every block passes and a re-read passes.
+**5. Cold read (mandatory gate).** Give the finished script to a fresh Haiku subagent with no context, told it knows nothing about the topic. For each block it says what the block said, why it matters, where the video goes next and whose each figure is. Then it names the whole thread, the action with its tools and whether it could do it tonight, and quotes the hardest sentence and every image it had to decode. Rewrite what it can't say back before delivering. It reads and never writes. It caught a script CutKit graded B- that the author called unreadable. It tests understanding, not reach (a 66x breakout got 2/5 because it shows its code on screen), so the anchor decides structure. Done when every block passes and a re-read passes.
 
 **6. Voice.** `humanizer` runs over the finished script before anyone reads it on camera, after opening `voice-measured.md`. Count first-person pronouns first: zero on a hook; `references/writing-the-script.md` says where a few are allowed in a body. A dictated take is the script: strip the restarts, change nothing else, and report a gate hit on his sentence instead of rewriting it. Done when `npx -y -p @heyramzi/lint heyramzi-slop <file>` exits 0.
 
@@ -62,7 +63,7 @@ Done when the page is under 30 days old or was refreshed.
 
 ## Storing the script
 
-A video has exactly one script and it lives on its record. Saving it runs the arithmetic half of this page: beats against floor and ceiling, a word cap per beat, a why block first, second person outnumbering first in every block, one action in the ask, no throat-clearing transition, a visible state change ending each block, at most 8 numbers a block. Change one and change the other in the same session. Slop and an off-register take are refused on save.
+A video has exactly one script and it lives on its record. Saving it runs the arithmetic half of this page: beats against floor and ceiling, a word cap per beat, a why block first, second person outnumbering first in every block, one action in the ask, no throat-clearing transition, a visible state change ending each block, at most 8 numbers a block, no example figure in the viewer's mouth and no number whose origin is put off. Change one and change the other in the same session. Slop and an off-register take are refused on save.
  A script failing the arithmetic still stores, because 300 words over is easier to trim than to lose. The novice test isn't arithmetic: no save checks it, so it runs before the save.
 
 A build video carries its prompts. A block's `prompts` is a list of `{ step, prompt }` pairs in the order pasted into Claude, each adding one thing to what the last built.
