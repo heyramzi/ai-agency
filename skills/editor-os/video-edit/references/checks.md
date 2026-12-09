@@ -117,6 +117,28 @@ Two checks run without being asked, from `cutcheck <dir>` and before every Tella
   reads like a clean take (-16.3 on that take's shipped export), so the system audio check is the
   gate and this one is the backstop.
 
+## The zero-feedback gate
+
+The goal of a Tella handoff is that the author watches it and has no note (The author, 9 Dec 2026: "objectif feedback zéro"). Every note he gave on "Déclarer son LMNP" (TSK-4115) is a check here, run before handoff, each with its proof. A note he gives that this list didn't catch becomes a new row the same day, and a code check where the API can see it.
+
+| Check | Proof |
+| --- | --- |
+| Every retake cut to its last full take, digressions and asides out | `candidates.py --check` and a full read of the kept words from Tella's live transcript |
+| Every section is a brand saved layout, none Custom | the layout track read back |
+| Camera layouts fill the canvas: no border, at every Cam level | a frame per level |
+| Only Cam X1 and Cam X2, alternating; Bubble v2 is the default, the camera only for a concept said to camera | the layout track read back |
+| No two neighbouring sections with the same layout | the layout track read back |
+| The author's hand-made section choices kept | `place` reports the sections it left alone |
+| Chapter cards number from 1 on the first card shown | a frame at the first card |
+| A site, tool or price he names is shown as a real screenshot on his words; competitors blurred, the official site named | a frame per screenshot |
+| A screenshot replaces the text card under it | the overlay list read back |
+| One overlay at a time, inside the canvas, off his face | frames at each entry, exit and hand-off |
+| The brand's name card on "je m'appelle the author"; one card only | frames at entry, middle, exit |
+| The brand's shared app animation and CTA, from the Library, on the product mention | a frame per beat |
+| Text cards in the brand font | a card frame |
+| Music bed at the brand level (Locameublé 0.053) | the bed's volume read back |
+| Mic recorded without Wave Link's Noise Removal (S onsets intact) | 5 ms jumps per minute on a raw minute, before the first cut |
+
 ## The export gate
 
 Before export, on every video:
