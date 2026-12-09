@@ -13,6 +13,7 @@ Read `RUN.json` first. Its `format` picks the format file: [shorts.md](reference
 
 ## Rules for every pass
 
+- **Work on the system, not on the video.** Each note the author gives on one video is fixed in that video and, in the same run, made into the thing that stops it coming back on the next one: a check or default in the CLI (with its test), a shared asset in the brand's library, or a line in [learned-patterns.md](references/learned-patterns.md). A note fixed only in one Tella project comes back on the next video. Something every video of a brand repeats (its CTA, its app animation, its end screen) is built once, uploaded to Tella's Library (Shared with team) and kept in the repo beside the brand's other assets, never redrawn per video.
 - **Descript goes through `bun run descript`.** The browser, the published API and Underlord write outside the CLI's commit gate and get reverted or corrupted.
   The API once broke an edit that had to be re-uploaded by hand, and Underlord littered a project with test sequences.
   No verb for it? Write the verb in `CLIs/descript/`. Credentials and the write model: [descript-cli.md](references/descript-cli.md); renders: [rendering.md](references/rendering.md).
