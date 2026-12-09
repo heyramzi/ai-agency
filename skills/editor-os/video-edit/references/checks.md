@@ -132,6 +132,7 @@ The goal of a Tella handoff is that the author watches it and has no note (The a
 | Chapter cards number from 1 on the first card shown | a frame at the first card |
 | A site, tool or price he names is shown as a real screenshot on his words; competitors blurred, the official site named | a frame per screenshot |
 | A screenshot replaces the text card under it | the overlay list read back |
+| Text cards only over full-screen camera (Cam X1, Cam X2): a screen stretch stays Bubble v2, never pulled to the camera to hold one | `plan` and `place` name no refused `Text Left + Right` row; `place --text-only` says Tella has every card and none of a refused row |
 | One overlay at a time, inside the canvas, off his face | frames at each entry, exit and hand-off |
 | The brand's name card on "je m'appelle the author"; one card only | frames at entry, middle, exit |
 | The brand's shared app animation and CTA, from the Library, on the product mention | a frame per beat |
