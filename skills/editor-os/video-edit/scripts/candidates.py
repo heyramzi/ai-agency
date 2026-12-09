@@ -40,6 +40,14 @@ import schema
 
 WINDOW = 400        # a restart lands within this many characters of its attempt
 SHINGLE = 3         # words per repeated run
+RESTART_WINDOW = 170    # about 10 s of speech: a second try this close REPLACES the first
+# A candidate is "near" (printed RESTART, read first) when its second try lands within that window
+# AND after a pause: the speaker stopped, then started again. Anaphora ("vous allez acheter X,
+# vous allez acheter Y") runs on without a stop, and made 68 of 74 candidates look alike on LMNP.
+OPENER = 2          # words a restart repeats before its tail goes somewhere else
+FILLERS = {"and", "so", "but", "now", "well", "okay", "ok", "um", "uh", "et", "donc", "alors",
+           "mais", "bah", "ben", "euh", "puis", "voila", "voilà"}
+CLAUSE_END = re.compile(r"[.?!,;:\u2026]$")
 TRUNCATION = re.compile(r"\S*(?:--|\.\.\.)(?=\s|$)|\b[A-Za-z]{1,3}-(?=\s)")
 
 # Phrases that OPEN a digression rather than being one: "you could potentially" is often the
@@ -162,10 +170,54 @@ def repeats(text):
     return kept
 
 
+def restarts(text, spans):
+    """Spans where a clause opens the way an earlier one did, within one breath, and goes elsewhere.
+
+    `repeats` only sees a run of 3 identical words, so a restart whose tail changes after 2 words
+    ("Il faut que j'aie fait ma declaration. Il faut avoir fait la declaration guichet unique.")
+    is invisible to it, and so is a 3-word one when its first words are tangled with a date.
+    The later opening has to start a clause (after a stop or comma, or a paragraph); the earlier
+    one can sit anywhere, because a try the speaker abandons usually trails off mid-clause
+    ("le 30 novembre il va falloir que j'aie fait ma declaration"). A chain runs from its first
+    opening to the START of the last, so the last attempt survives whole.
+    """
+    toks = [(re.sub(r"[^\w']", "", m.group(0).lower()), m.start(), m.group(0))
+            for m in re.finditer(r"\S+", text)]
+    block_starts = {a for a, _ in spans}
+    starts = {0} | {i + 1 for i, (_, _, raw) in enumerate(toks[:-1]) if CLAUSE_END.search(raw)}
+    starts |= {i for i, (_, at, _) in enumerate(toks) if at in block_starts}
+
+    seen = {}                   # opener words -> [(char start, starts a clause)]
+    for i, (word, at, _) in enumerate(toks):
+        words = [t for t, _, _ in toks[i:i + OPENER]]
+        if word in FILLERS or len(words) < OPENER or not all(words):
+            continue
+        m = i
+        while m > 0 and toks[m - 1][0] in FILLERS:
+            m -= 1              # "Donc il va falloir": the filler belongs to the opening
+        opens = m in starts
+        seen.setdefault(" ".join(words), []).append((toks[m][1] if opens else at, opens))
+
+    out = []
+    for hits in seen.values():
+        chain = [hits[0]]
+        for pos, opens in hits[1:]:
+            if pos - chain[-1][0] > RESTART_WINDOW:
+                if len(chain) > 1:
+                    out.append([chain[0][0], chain[-1][0]])
+                chain = [(pos, opens)]
+            elif opens:
+                chain.append((pos, opens))
+        if len(chain) > 1:
+            out.append([chain[0][0], chain[-1][0]])
+    return sorted(out)
+
+
 def candidate(kind, spans, a, b, text):
     bi, at = where(spans, a)
     return {"kind": kind, "b": bi, "at": at, "g": a, "t": text[a:b],
-            "keep": text[b:b + 70], "slices": slices(spans, a, b)}
+            "keep": text[b:b + 70], "slices": slices(spans, a, b),
+            "near": b - a <= RESTART_WINDOW and any(a < at <= b for at, _ in spans)}
 
 
 def find(blocks):
@@ -192,7 +244,11 @@ def find(blocks):
         if prev and c["g"] < prev["g"] + len(prev["t"]):
             continue
         kept.append(c)
-    return kept
+    # a restart is what the 3-word search cannot see, so it only adds what no other candidate covers
+    for a, b in restarts(text, spans):
+        if not any(a < k["g"] + len(k["t"]) and k["g"] < b for k in kept):
+            kept.append(candidate("restart", spans, a, b, text))
+    return sorted(kept, key=lambda c: c["g"])
 
 
 def masks(blocks, needles):
@@ -249,23 +305,30 @@ def main():
             schema.needle_text(n) for n in schema.load(args[1], "needles")]
         marks = editwords.dropped_marks(tella) if tella and not needles else masks(blocks, needles)
         missed = [(c, rest) for c in cands if (rest := live(c, blocks, marks))]
+        missed.sort(key=lambda m: not m[0]["near"])     # a same-breath restart is read first
         for c, rest in missed:
-            print(f"UNCOVERED b{c['b']} {c['kind']}: {c['t'][:110]!r}")
+            tag = "RESTART " if c["near"] and c["kind"] in ("repeat", "restart") else ""
+            print(f"UNCOVERED {tag}b{c['b']} {c['kind']}: {c['t'][:110]!r}")
             for bi, piece in rest:
                 print(f"    still live in b{bi}: {piece[:96]!r}")
-            if c["kind"] == "repeat":
+            if c["kind"] in ("repeat", "restart"):
                 print(f"    the keep is the LAST attempt: {c['keep'][:96]!r}")
             if tella:
                 print(f"    drop {' '.join(editwords.drop_args(tella, c['slices']))}")
         cut = (sum(m.count(1) for m in marks) if tella and not needles
                else sum(len(n) for n in needles if any(n in b for b in blocks)))
-        print(f"\n{len(cands)} candidates, {len(missed)} uncovered")
+        near = sum(1 for c, _ in missed if c["near"] and c["kind"] in ("repeat", "restart"))
+        print(f"\n{len(cands)} candidates, {len(missed)} uncovered, {near} of them a restart within"
+              f" one breath (read those first)")
         print(f"cut list removes {cut} of {chars} chars = {100 * cut / chars:.1f}%")
         return 1 if missed else 0
 
+    # a second try within one breath of the first is the likeliest retake: list those first
+    cands.sort(key=lambda c: (not (c["near"] and c["kind"] in ("repeat", "restart")), c["g"]))
     for c in cands:
-        print(f"b{c['b']:<3} {c['kind']:<10} {c['t'][:110]!r}")
-        if c["kind"] == "repeat":
+        tag = "RESTART" if c["near"] and c["kind"] in ("repeat", "restart") else c["kind"]
+        print(f"b{c['b']:<3} {tag:<10} {c['t'][:110]!r}")
+        if c["kind"] in ("repeat", "restart"):
             last = c["slices"][-1][0]
             print(f"{'':<15}keep {c['keep'][:96]!r}   (cut spans b{c['b']}-b{last})")
         if tella:

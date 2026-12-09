@@ -84,9 +84,57 @@ def retakes(fails):
         fails.append("a cut list that removes every earlier attempt read as uncovered")
 
 
+# LMNP "Declarer son LMNP", 9 Dec 2026, the author: a retake left in around the timeline example. Tella
+# breaks a block at each pause of a second or more, so this is its live script verbatim. The three
+# tries open "il va falloir" and the tails differ ("que j'aie fait ma declaration", "avoir fait la
+# declaration le 30 novembre", "avoir fait la declaration guichet unique"). The list had it, among
+# 74 candidates that all looked the same, and nobody read it: so it has to print as RESTART.
+LMNP = [
+    "Je mets une annonce le 5 novembre, le 10 novembre il y a une visite, le 15 novembre il veut "
+    "rentrer, le 30 novembre",
+    "il va falloir que j'aie fait ma d\u00e9claration.",
+    "Il va falloir avoir fait la d\u00e9claration le 30 novembre, il va falloir avoir fait la "
+    "d\u00e9claration guichet unique.",
+]
+LMNP_KEEP = "le 30 novembre, il va falloir avoir fait la d\u00e9claration guichet unique."
+
+# The same restart with only two opening words shared: the 3-word search sees nothing here.
+TWO_WORDS = [
+    "Il faut que j'aie fait ma declaration.",
+    "Il faut avoir fait la declaration guichet unique.",
+]
+
+# Anaphora runs on without a stop and is not a restart, however alike its two halves open.
+ANAPHORA = [
+    "Vous allez acheter du meuble chez IKEA, vous allez acheter de l'outillage chez Leroy Merlin.",
+]
+
+
+def restarts_in_a_breath(fails):
+    got = [c for c in candidates.find(LMNP) if c["near"]]
+    if len(got) != 1:
+        fails.append("expected one RESTART over the LMNP timeline, got %d" % len(got))
+    else:
+        text, _ = candidates.joined(LMNP)
+        keep = text[got[0]["g"] + len(got[0]["t"]):]
+        if not keep.startswith(LMNP_KEEP):
+            fails.append("the LMNP span keeps %r\n       wanted %r" % (keep[:80], LMNP_KEEP))
+        if [s[0] for s in got[0]["slices"]] != [0, 1, 2]:
+            fails.append("the LMNP cut spans blocks %s, wanted [0, 1, 2]"
+                         % [s[0] for s in got[0]["slices"]])
+    two = [c for c in candidates.find(TWO_WORDS) if c["kind"] == "restart" and c["near"]]
+    if len(two) != 1:
+        fails.append("expected one 2-word restart, got %d" % len(two))
+    elif not two[0]["keep"].startswith("Il faut avoir fait la declaration guichet unique"):
+        fails.append("the 2-word restart keeps %r" % two[0]["keep"])
+    if [c for c in candidates.find(ANAPHORA) if c["near"]]:
+        fails.append("anaphora with no pause read as a restart")
+
+
 def main():
     fails = []
     retakes(fails)
+    restarts_in_a_breath(fails)
 
     for text, want in CASES:
         got = [c for c in candidates.find([text]) if c["kind"] == "digression"]
@@ -104,7 +152,7 @@ def main():
     if fails:
         print("FAIL test_candidates\n     - %s" % "\n     - ".join(fails))
         return 1
-    print("PASS test_candidates  %d digressions bounded, %d left alone, last retake kept"
+    print("PASS test_candidates  %d digressions bounded, %d left alone, last retake kept, restart in a breath found"
           % (len(CASES), len(KEEP)))
     return 0
 
