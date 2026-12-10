@@ -32,6 +32,7 @@ Usage:
 Exit status is 1 when --check finds an uncovered candidate.
 """
 import json
+import os
 import re
 import sys
 
@@ -294,6 +295,8 @@ def main():
     comp = argv[argv.index("--comp") + 1] if "--comp" in argv else None
     if comp in args:
         args.remove(comp)
+    if os.path.isdir(args[0]):
+        args[0] = os.path.join(args[0], "edit.json")
     tella = editwords.read(args[0], live="--live" in argv)
     blocks = tella["blocks"] if tella else load(args[0], comp, cut="--live" in argv)
     cands = find(blocks)
