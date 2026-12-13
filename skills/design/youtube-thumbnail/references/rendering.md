@@ -54,7 +54,7 @@ Do not redraw the face. Do not restyle. Do not re-typeset the text. Do not chang
 
 Naming what must not change is the whole job: a model asked only to enlarge a logo will
 re-typeset the overlay and re-crop. List the survivors, take 3 samples. The edit pass is the
-one case still on Pro; nobody has re-run it on Nano Banana 2 since 25 Aug.
+one case once drawn on Pro; it now runs on Nano Banana 3 like every other image (13 Dec 2026).
 
 A concept with a `templateId` renders from [`templates.md`](templates.md) and ignores its prose fields
 (`buildPrompt` hands off to `compileTemplatePrompt`). The template names the provider, so
