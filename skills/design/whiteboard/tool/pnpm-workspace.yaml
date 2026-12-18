@@ -2,3 +2,8 @@
 # this pnpm blocks that script and the first `pnpm build` on a fresh clone fails.
 allowBuilds:
   esbuild: true
+
+overrides:
+  # WHY: socket.io-client's engine.io-client pulls ws below 8.23.0, which has a memory exhaustion
+  # DoS through unbounded pong replies (GHSA-37g9-w4hg-h9qr, high).
+  ws@<8.23.0: ">=8.23.0"
