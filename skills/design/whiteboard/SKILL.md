@@ -19,7 +19,7 @@ The wall a viewer reads while you talk over it. Pick the branch by how it reache
 
 1. Pick a shape per concept. Walk the script concept by concept and ask what shape it is; one
    shape for everything means nobody thought about the idea. Done when no 2 neighbouring concepts share a shape without a reason.
-2. Lay out one canvas in the video's order. A video gets exactly one board, its chapters top to
+2. Before laying out, open [exemplars.md](references/exemplars.md) and name the entry this board is closest to. Lay out one canvas in the video's order. A video gets exactly one board, its chapters top to
    bottom or left to right, with air between them. A board per idea resets the viewer's
    bearings. A YouTube board follows the spine in [video-board.md](references/video-board.md).
 3. Write the labels as first-party copy. Run the `humanizer` loop on every one, and keep internal
