@@ -13,6 +13,8 @@ edit that will.
   ([Triggering](#triggering)).
 - Provenance. All examples happened, with the real path, number, error or name. An invented
   one teaches the reader to trust none.
+- Exemplars. `references/exemplars.md` holds 5 to 8 real, measured, linked wins, and the
+  drafting step links it ([exemplars.md](exemplars.md)).
 - Altitude. The body routes; references do. A section liftable whole into a reference goes
   there. No `.md` runs past 200 lines, a skill holds at most 25 (both gated), and a body that
   is mostly reference material fails at 120. `humanizer` once ran 247 lines pointing at 21 files
