@@ -47,7 +47,11 @@ a commit style a big project enforces, or an issue template behind a fast triage
 
 ## The file
 
-`references/exemplars.md` in the skill, 5 to 8 entries, under 200 lines. The skill's body links
+`references/exemplars.md` in the skill, 5 to 8 entries, under 200 lines. A job the world rarely
+measures in public (a meeting recap, a contract flow, a sound choice) may hold 3 or 4, ending with
+a `## Gaps` line that names what was searched and what to log so our own number can fill it. A
+weak entry padded in to reach 5 is worse than a short file: 7 of the first 40 files stopped at 4
+rather than cite an unsourced blog figure (TSK-4815). The skill's body links
 it from the step that drafts or judges, with the condition: "Before the first draft, open
 [exemplars.md](references/exemplars.md) and name the entry this draft is closest to."
 
