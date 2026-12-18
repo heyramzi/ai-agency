@@ -53,7 +53,7 @@ a `## Gaps` line that names what was searched and what to log so our own number 
 weak entry padded in to reach 5 is worse than a short file: 7 of the first 40 files stopped at 4
 rather than cite an unsourced blog figure (TSK-4815). The skill's body links
 it from the step that drafts or judges, with the condition: "Before the first draft, open
-[exemplars.md](references/exemplars.md) and name the entry this draft is closest to."
+`[exemplars.md](references/exemplars.md)` and name the entry this draft is closest to."
 
 ```markdown
 # Exemplars: <skill>
