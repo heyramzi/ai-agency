@@ -20,7 +20,8 @@ An entry gets in only when all 4 hold:
    praised" isn't a number. A number only the maker claims is labelled `(self-reported)`.
 3. **The link resolves.** Fetched today with `curl -sL -A "Mozilla/5.0" -o /dev/null -w '%{http_code}'`
    and got a 200, or read through the `browser` skill. A dead page goes through
-   `web.archive.org/web/2026/<url>`, and that archive link is the one written down.
+   `web.archive.org/web/2026/<url>`, and that archive link is the one written down. Read
+   the archive with curl too: WebFetch refuses web.archive.org outright (TSK-4815).
 4. **It matches the skill's job at our scale.** At least 2 entries per file come from a company
    or creator under 50 people, because a Stripe page that works on Stripe's brand alone teaches
    nothing a solo agency can copy.
