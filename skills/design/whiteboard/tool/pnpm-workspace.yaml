@@ -7,3 +7,29 @@ overrides:
   # WHY: socket.io-client's engine.io-client pulls ws below 8.23.0, which has a memory exhaustion
   # DoS through unbounded pong replies (GHSA-37g9-w4hg-h9qr, high).
   ws@<8.23.0: ">=8.23.0"
+# WHY: TypeScript 7.1.2 (and its svelte2tsx 0.7.67) were under a day old on 18 Dec 2026 and
+# Ramzi asked to skip the 24h wait (TSK-4762). Pinned to those versions, so later releases
+# still wait.
+minimumReleaseAgeExclude:
+  - '@typescript/typescript-aix-ppc64@7.1.2'
+  - '@typescript/typescript-android-arm64@7.1.2'
+  - '@typescript/typescript-darwin-arm64@7.1.2'
+  - '@typescript/typescript-darwin-x64@7.1.2'
+  - '@typescript/typescript-freebsd-arm64@7.1.2'
+  - '@typescript/typescript-freebsd-x64@7.1.2'
+  - '@typescript/typescript-linux-arm64@7.1.2'
+  - '@typescript/typescript-linux-arm@7.1.2'
+  - '@typescript/typescript-linux-loong64@7.1.2'
+  - '@typescript/typescript-linux-mips64el@7.1.2'
+  - '@typescript/typescript-linux-ppc64@7.1.2'
+  - '@typescript/typescript-linux-riscv64@7.1.2'
+  - '@typescript/typescript-linux-s390x@7.1.2'
+  - '@typescript/typescript-linux-x64@7.1.2'
+  - '@typescript/typescript-netbsd-arm64@7.1.2'
+  - '@typescript/typescript-netbsd-x64@7.1.2'
+  - '@typescript/typescript-openbsd-arm64@7.1.2'
+  - '@typescript/typescript-openbsd-x64@7.1.2'
+  - '@typescript/typescript-sunos-x64@7.1.2'
+  - '@typescript/typescript-win32-arm64@7.1.2'
+  - '@typescript/typescript-win32-x64@7.1.2'
+  - 'typescript@7.1.2'
