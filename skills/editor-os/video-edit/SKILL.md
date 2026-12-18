@@ -38,6 +38,8 @@ python3 $R block $D <n> --why "<the one-action unblock>"
 
 Siblings: `social` (`references/shorts-production.md` for encoding, Drive, ClickUp and calendar; captions), `video-script` (the script), `broll` (a shot that exists), `motion-design` (a clip that's built).
 
+Before the first cut of pass 1, and when judging a finished one, open [exemplars.md](references/exemplars.md) and name the entry this video is closest to.
+
 ## The passes
 
 `schemas/passes.json`, which `run.py` reads, is the one home of the order. A pass is done when its last column is true.

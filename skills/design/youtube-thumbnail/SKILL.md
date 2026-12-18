@@ -35,6 +35,7 @@ the render path copy the execution rules. **Change one, change the others in the
    title the claim wants. Shapeless concept or a set repeating the last one: sourcing section of
    [`references/angle.md`](references/angle.md). Done when each of the 3 concepts makes a
    different claim about a different beat, and each proof line is a quote.
+   Before naming it, open [exemplars.md](references/exemplars.md) and name the entry this frame is closest to.
 3. Name the one thing. Write "The eye lands on ___, and that tells the viewer ___." Winners
    carry 1 or 2 elements; our own control band carries 5 to 8. Done when both blanks
    are filled.

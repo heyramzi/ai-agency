@@ -27,7 +27,8 @@ An entry gets in only when all 4 hold:
    nothing a solo agency can copy.
 
 Our own measured wins count first: search `qmd`, `company/`, `wiki/` and the ticket board for a
-post, page, email or app that beat its baseline, and cite the ticket or file.
+post, page, email or app that beat its baseline, and cite the ticket or file. In a skill that
+`publish-public.mjs` ships to `ai-agency`, wrap each of our own entries in ``, so client data and internal paths stay home.
 
 A skill that drives a tool (a bank CLI, the ticket board, Amazon support) takes the best public
 practice for that job, with proof it worked. That means a documented A-to-z claim that got its refund,

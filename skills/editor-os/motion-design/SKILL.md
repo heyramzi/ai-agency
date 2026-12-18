@@ -90,7 +90,7 @@ default. To re-vendor, replace the `remotion-*` folders whole from
 
 ## Steps
 
-The `motion-designer` agent runs one beat; these steps run a whole set.
+The `motion-designer` agent runs one beat; these steps run a whole set. Before the first design of a clip, open [exemplars.md](references/exemplars.md) and name the entry it is closest to.
 
 3. Run `editor-os motion place --line "<the line>"` and take its pick, or `editor-os motion --find "<the line>"` and pick the cell whose use-when line says what the beat
    needs (`editor-os motion rules` says when b-roll wins). A miss is a bespoke clip built from the kit's primitives and tokens, never a near miss, and your report names the job that's missing (`references/placement.md`).
