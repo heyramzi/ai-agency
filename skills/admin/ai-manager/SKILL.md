@@ -57,6 +57,9 @@ The author corrected on a screen) isn't a skill fix: it goes to that repo's `DES
    [creation-process.md](references/creation-process.md). A Judgment skill writes its eval first.
 4. Write the scripts, references and assets first (`scripts/init_skill.py <name> --path <dir>`),
    then the body last, as a router, after opening [skill-floor.md](references/skill-floor.md).
+   Before the first draft, open [exemplars.md](references/exemplars.md) and name the entry this
+   draft is closest to. A new skill's own `references/exemplars.md` follows
+   [exemplars-standard.md](references/exemplars-standard.md).
 
 Done when `audit` passes and every floor check has an answer.
 
