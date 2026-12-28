@@ -38,9 +38,9 @@ frame only.
 
 ## Recording the pick
 
-Record it, don't remember it. On `/youtube/concepts` the "Run with this angle" control writes
-`chosen` onto the stored set; the script generator reads it through `chosenAngle` and
-`packagingBrief`(the concept schema)
+Record it, don't remember it. On the video's Thumbnails tab (`/youtube/videos/<concept id>?tab=thumbnails`) the "Run with this angle" control writes
+`chosen` onto the stored set; the script grade reads it through `chosenAngle`
+(the concept schema)
 . The script treats the claim as a debt: paid in the first block, in the frame's
 words. Left unrecorded, the ops-ceiling video claimed "hiring won't fix it" in 3 frames and reached
 it at 01:33.

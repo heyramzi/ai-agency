@@ -93,6 +93,6 @@ channel's control band. Craft faults: a subject with no rim light; an object bes
 scale, square-on (a logo bug); everything on one plane, then deleting elements to fix the clutter.
 
 **This list is enforced.** Every fault has an id in
-one fault list the generator reads, and a frame on the concepts page is crossed off
-against them, not deleted. Counts across the wall go to the concept generator on the next draw,
-worst offender first. Add a fault in both files in the same session.
+one fault list the generator reads, and a frame on the video's page is crossed off
+against them, not deleted. Read the crossed-off frames before the next draw. Add a fault in both
+files in the same session.

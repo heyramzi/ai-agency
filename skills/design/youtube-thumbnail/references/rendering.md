@@ -71,7 +71,7 @@ Keep any second caller on the same module.
 ## Filing the result
 
 **A rendered thumbnail is filed on its concept**, never a loose file or standalone HTML sheet:
-`/youtube/concepts` is the wall frames are judged on.
+`/youtube/videos/<concept id>?tab=thumbnails` is the wall frames are judged on.
 File the frame against the video's concept record with the build orders merged into its metadata; a
 stored set that fails the schema disappears silently, so read it back before you say it's done.
 
