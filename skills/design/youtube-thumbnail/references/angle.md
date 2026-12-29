@@ -38,8 +38,8 @@ frame only.
 
 ## Recording the pick
 
-Record it, don't remember it. The author picks the frame on the video's Thumbnails tab, and you record its angle: `bun run cli concepts thumbnails <concept id> --chosen "<angle name>"` writes
-`chosen` onto the stored set; the script grade reads it through `chosenAngle`
+Record it, don't remember it.Once a frame is picked, write its angle's name as `chosen` onto the stored set.
+ The script grade reads it through `chosenAngle`
 (the concept schema)
 . The script treats the claim as a debt: paid in the first block, in the frame's
 words. Left unrecorded, the ops-ceiling video claimed "hiring won't fix it" in 3 frames and reached
