@@ -38,7 +38,7 @@ frame only.
 
 ## Recording the pick
 
-Record it, don't remember it. On the video's Thumbnails tab (`/youtube/videos/<concept id>?tab=thumbnails`) the "Run with this angle" control writes
+Record it, don't remember it. The author picks the frame on the video's Thumbnails tab, and you record its angle: `bun run cli concepts thumbnails <concept id> --chosen "<angle name>"` writes
 `chosen` onto the stored set; the script grade reads it through `chosenAngle`
 (the concept schema)
 . The script treats the claim as a debt: paid in the first block, in the frame's
