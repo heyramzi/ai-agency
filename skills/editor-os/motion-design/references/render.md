@@ -5,6 +5,8 @@ first half before your first keyed render. The second half covers the other rend
 
 **Render drafts at 720p with `--concurrency=1`, and the 1080p master once at the end.** Check a beat on stills, never a full-length render: a laptop running other builds gets hot fast.
 
+**Give `remotion bundle --out-dir` a folder that doesn't exist yet, and check `index.html` is in it.** With a folder made first it stops before writing `index.html`, and `remotion still <that folder>` then reads the path as a composition id: `Could not find composition with ID .../bundle` (TSK-5340, 29 Dec 2026).
+
 ## Alpha fails silently
 
 The project's `remotion.config.ts` sets h264 for opaque clips. An overlay that inherits it renders clean,
