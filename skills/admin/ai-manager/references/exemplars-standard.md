@@ -26,11 +26,11 @@ An entry gets in only when all 4 hold:
    or creator under 50 people, because a Stripe page that works on Stripe's brand alone teaches
    nothing a solo agency can copy.
 
-Our own measured wins count first: search `qmd`, `company/`, `wiki/` and the ticket board for a
-post, page, email or app that beat its baseline, and cite the ticket or file. In a skill that
+Our own measured wins count first: search `qmd`, `company/`, `wiki/` and the task board for a
+post, page, email or app that beat its baseline, and cite the task or file. In a skill that
 `publish-public.mjs` ships to `ai-agency`, wrap each of our own entries in ``, so client data and internal paths stay home.
 
-A skill that drives a tool (a bank CLI, the ticket board, Amazon support) takes the best public
+A skill that drives a tool (a bank CLI, the task board, Amazon support) takes the best public
 practice for that job, with proof it worked. That means a documented A-to-z claim that got its refund,
 a commit style a big project enforces, or an issue template behind a fast triage time.
 

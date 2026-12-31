@@ -32,4 +32,4 @@ Open before the first design of a clip, and when judging one. Name the entry the
 
 ## Gaps
 
-Only 4 entries reach the bar so far. The weak point is a small-company clip with a measured lift on a plain talking-head video, which is our own case. Add one from our own Shorts when a clip's retention is read against a baseline in a ticket.
+Only 4 entries reach the bar so far. The weak point is a small-company clip with a measured lift on a plain talking-head video, which is our own case. Add one from our own Shorts when a clip's retention is read against a baseline in a task.
